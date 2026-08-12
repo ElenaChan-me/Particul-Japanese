@@ -1,0 +1,24 @@
+{
+  "id": "particul-japanese",
+  "name": "Particul Japanese Translation",
+  "version": "1.0.0",
+  "language": "ja-JP",
+  "game": "Particul",
+  "description": "Particul の非公式日本語化MOD。表示テキストのみを日本語化し、ゲームロジック・内部ID・セーブデータは一切変更しません。",
+  "offline": true,
+
+  "supportedGameBuild": "21967676",
+  "supportedElectron": "39.2.7",
+  "sourceHash": {
+    "renderer/main_window/index.js": "07F3FE89624CC77407E608917F6E3DE06E1910AA86B46A69E882296956415C88",
+    "renderer/main_window/index.html": "22CA7796AC6DB93F868CE4C0E815660754DB8EF44E75612352FE10A5F8630FB0"
+  },
+
+  "debug": false,
+  "_debugNote": "When true, mod/diagnostics.js is loaded and reports runtime statistics to 127.0.0.1 for development verification. Release builds ship with false AND exclude diagnostics.js from the package entirely, so the MOD makes no network connection of any kind.",
+
+  "expectedUnits": 397,
+  "_unitsNote": "Informational only. A different count is logged, never enforced, so the translation database can grow without a code change.",
+
+  "_disclaimer": "Unofficial fan translation. Not affiliated with or endorsed by the game's developer or publisher."
+}

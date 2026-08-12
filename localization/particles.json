@@ -1,0 +1,110 @@
+[
+  {
+    "particleId": 1,
+    "name": "sand",
+    "threshold": 1,
+    "cost": 2,
+    "color": "#deb887",
+    "enabledAtStart": null,
+    "offset": 179650
+  },
+  {
+    "particleId": 2,
+    "name": "iron",
+    "threshold": 100,
+    "cost": 10,
+    "color": "#cccccc",
+    "enabledAtStart": null,
+    "offset": 179753
+  },
+  {
+    "particleId": 3,
+    "name": "copper",
+    "threshold": 200,
+    "cost": 30,
+    "color": "#cc7733",
+    "enabledAtStart": null,
+    "offset": 179859
+  },
+  {
+    "particleId": 4,
+    "name": "silver",
+    "threshold": 500,
+    "cost": 100,
+    "color": "#e0e0e0",
+    "enabledAtStart": null,
+    "offset": 179967
+  },
+  {
+    "particleId": 5,
+    "name": "gold",
+    "threshold": null,
+    "cost": 300,
+    "color": "#ffd700",
+    "enabledAtStart": null,
+    "offset": 180076
+  },
+  {
+    "particleId": 6,
+    "name": "emerald",
+    "threshold": null,
+    "cost": 500,
+    "color": "#00674F",
+    "enabledAtStart": null,
+    "offset": 180183
+  },
+  {
+    "particleId": 7,
+    "name": "sapphire",
+    "threshold": null,
+    "cost": null,
+    "color": "#0F52BA",
+    "enabledAtStart": null,
+    "offset": 180303
+  },
+  {
+    "particleId": 8,
+    "name": "ruby",
+    "threshold": null,
+    "cost": null,
+    "color": "#d10056",
+    "enabledAtStart": null,
+    "offset": 180424
+  },
+  {
+    "particleId": 9,
+    "name": "diamond",
+    "threshold": null,
+    "cost": null,
+    "color": "#b9f2ff",
+    "enabledAtStart": null,
+    "offset": 180541
+  },
+  {
+    "particleId": 10,
+    "name": "copium",
+    "threshold": 77777,
+    "cost": -1,
+    "color": "#fff8fa",
+    "enabledAtStart": null,
+    "offset": 180661
+  },
+  {
+    "particleId": 11,
+    "name": "hopium",
+    "threshold": 88888,
+    "cost": -2,
+    "color": "#c900ff",
+    "enabledAtStart": null,
+    "offset": 180772
+  },
+  {
+    "particleId": 12,
+    "name": "gamewinnium",
+    "threshold": 999999,
+    "cost": -3,
+    "color": "#c900ff",
+    "enabledAtStart": null,
+    "offset": 180883
+  }
+]

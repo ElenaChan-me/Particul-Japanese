@@ -1,0 +1,645 @@
+[
+  {
+    "normalised": "sand",
+    "ids": [
+      "particle.sand",
+      "data.ui.sand.name"
+    ],
+    "sources": [
+      "sand"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "jammed",
+    "ids": [
+      "canvas.popup.jammed",
+      "extractor.jammed"
+    ],
+    "sources": [
+      "Jammed!",
+      "jammed!"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "boot",
+    "ids": [
+      "data.ui.boot.name",
+      "data.ui.boot.name_2"
+    ],
+    "sources": [
+      "boot"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "allbootsrespin",
+    "ids": [
+      "gambling.all_boots_re_spin",
+      "gambling.all_boots_re_spin_2"
+    ],
+    "sources": [
+      "ALL BOOTS... RE-SPIN!"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "jackpot",
+    "ids": [
+      "gambling.jackpot",
+      "gambling.jackpot_2"
+    ],
+    "sources": [
+      "JACKPOT!"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "super",
+    "ids": [
+      "ui.super",
+      "ui.super_2"
+    ],
+    "sources": [
+      "SUPER"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "mega",
+    "ids": [
+      "ui.mega",
+      "ui.mega_2"
+    ],
+    "sources": [
+      "MEGA"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "ultra",
+    "ids": [
+      "ui.ultra",
+      "ui.ultra_2"
+    ],
+    "sources": [
+      "ULTRA"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "close",
+    "ids": [
+      "menu.close",
+      "menu.close_2",
+      "menu.close_3",
+      "menu.close_4",
+      "menu.close_5",
+      "menu.close_6"
+    ],
+    "sources": [
+      "Close",
+      "close"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "respin0",
+    "ids": [
+      "gambling.re_spin_0",
+      "gambling.re_spin_0_2"
+    ],
+    "sources": [
+      "Re-spin! ({0})"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "free",
+    "ids": [
+      "ui.free",
+      "ui.free_2",
+      "ui.free_3",
+      "ui.free_4"
+    ],
+    "sources": [
+      "Free"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "max",
+    "ids": [
+      "ui.max_2",
+      "ui.max_3",
+      "ui.max_4",
+      "ui.max_5",
+      "ui.max_6",
+      "ui.max"
+    ],
+    "sources": [
+      " (MAX)",
+      "MAX",
+      " (MAX)"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "particul",
+    "ids": [
+      "research.particul.name",
+      "ui.particul"
+    ],
+    "sources": [
+      "Particul"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "slotmachine",
+    "ids": [
+      "research.slot-machine.name",
+      "gambling.slot_machine"
+    ],
+    "sources": [
+      "Slot Machine"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "pricewheel",
+    "ids": [
+      "research.price-wheel.name",
+      "gambling.price_wheel"
+    ],
+    "sources": [
+      "Price Wheel"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "increasesextractorspeed",
+    "ids": [
+      "research.extractor-efficiency-1.description",
+      "research.extractor-efficiency-2.description",
+      "research.extractor-efficiency-3.description",
+      "research.extractor-efficiency-4.description",
+      "research.extractor-efficiency-5.description"
+    ],
+    "sources": [
+      "Increases Extractor speed"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "givesextractorasmallchancetominetwoparticlesatthesametimealsogivesasmallerchanceforextractortojamfor05s",
+    "ids": [
+      "research.extractor-overdrive-2.description",
+      "research.extractor-overdrive-3.description"
+    ],
+    "sources": [
+      "Gives extractor a small chance to mine two particles at the same time. Also gives a smaller chance for extractor to jam for 0.5s"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "increasesmousedrillspeed",
+    "ids": [
+      "research.mouse-drill-speed-1.description",
+      "research.mouse-drill-speed-2.description",
+      "research.mouse-drill-speed-3.description",
+      "research.mouse-drill-speed-4.description"
+    ],
+    "sources": [
+      "Increases Mouse Drill speed"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "spin0",
+    "ids": [
+      "gambling.spin_0",
+      "gambling.spin_0_2"
+    ],
+    "sources": [
+      "Spin! ({0})"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "zerott",
+    "ids": [
+      "ui.zero_t_t",
+      "ui.zero_t_t_2"
+    ],
+    "sources": [
+      "zero T_T"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "01baseprice",
+    "ids": [
+      "ui.01_base_price",
+      "ui.01_base_price_2"
+    ],
+    "sources": [
+      "{0}+{1}% base price"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "gambler",
+    "ids": [
+      "data.gambling.gambler.name",
+      "gambling.gambler",
+      "gambling.gambler_2"
+    ],
+    "sources": [
+      "Gambler"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "scientist",
+    "ids": [
+      "data.ascension.scientist.name",
+      "ascension.scientist"
+    ],
+    "sources": [
+      "Scientist"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "ironman",
+    "ids": [
+      "data.ascension.iron-man.name",
+      "ascension.iron_man"
+    ],
+    "sources": [
+      "Iron Man"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "merchant",
+    "ids": [
+      "data.ascension.merchant.name",
+      "ascension.merchant"
+    ],
+    "sources": [
+      "Merchant"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "item",
+    "ids": [
+      "ui.item",
+      "ui.item_2"
+    ],
+    "sources": [
+      "Item"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "playtime",
+    "ids": [
+      "stats.playtime",
+      "stats.playtime_2"
+    ],
+    "sources": [
+      "Playtime",
+      "Playtime – "
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "h",
+    "ids": [
+      "ui.h",
+      "ui.h_2",
+      "ui.h_3"
+    ],
+    "sources": [
+      " h "
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "min",
+    "ids": [
+      "ui.min",
+      "ui.min_2",
+      "ui.min_3"
+    ],
+    "sources": [
+      " min)"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "months",
+    "ids": [
+      "ui.months",
+      "ui.months_2",
+      "ui.months_3",
+      "ui.months_4",
+      "ui.months_5",
+      "ui.months_6",
+      "ui.months_7"
+    ],
+    "sources": [
+      " months",
+      " months ",
+      " months ("
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "seconds",
+    "ids": [
+      "ui.seconds",
+      "ui.seconds_2",
+      "ui.seconds_3"
+    ],
+    "sources": [
+      " seconds)"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "years",
+    "ids": [
+      "ui.years",
+      "ui.years_2",
+      "ui.years_3"
+    ],
+    "sources": [
+      " years "
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "continue",
+    "ids": [
+      "menu.continue_2",
+      "menu.continue"
+    ],
+    "sources": [
+      "Continue"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "newgame",
+    "ids": [
+      "menu.new_game_2",
+      "menu.new_game"
+    ],
+    "sources": [
+      "New Game"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "select",
+    "ids": [
+      "ui.select",
+      "ui.select_2"
+    ],
+    "sources": [
+      "Select"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "01available",
+    "ids": [
+      "research.0_1_available",
+      "research.0_1_available_2"
+    ],
+    "sources": [
+      "{0} {1} available"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "chance",
+    "ids": [
+      "particle.chance",
+      "particle.chance_2",
+      "dev.chance"
+    ],
+    "sources": [
+      "Chance+",
+      "chance+",
+      "chance++"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "stats",
+    "ids": [
+      "stats.stats",
+      "stats.stats_2"
+    ],
+    "sources": [
+      "Stats"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "runhistory",
+    "ids": [
+      "stats.run_history",
+      "stats.run_history_2"
+    ],
+    "sources": [
+      "Run History"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "marketplace",
+    "ids": [
+      "marketplace.marketplace",
+      "marketplace.marketplace_2"
+    ],
+    "sources": [
+      "Marketplace"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "research",
+    "ids": [
+      "data.research.research.name",
+      "dev.research"
+    ],
+    "sources": [
+      "Research",
+      "research++"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "boost",
+    "ids": [
+      "research.boost",
+      "research.boost_2",
+      "research.boost_3"
+    ],
+    "sources": [
+      "BOOST",
+      "Boost",
+      "boost"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "s",
+    "ids": [
+      "ui.s",
+      "ui.s_2"
+    ],
+    "sources": [
+      "/s"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "upgradespeed",
+    "ids": [
+      "extractor.upgrade_speed",
+      "extractor.upgrade_speed_2"
+    ],
+    "sources": [
+      "upgrade speed"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "off",
+    "ids": [
+      "ui.off",
+      "ui.off_2",
+      "ui.off_3"
+    ],
+    "sources": [
+      "OFF",
+      "off"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "on",
+    "ids": [
+      "ui.on",
+      "ui.on_2",
+      "ui.on_3"
+    ],
+    "sources": [
+      "ON",
+      "on"
+    ],
+    "match": "normalised",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "0text",
+    "ids": [
+      "settings.0_text",
+      "settings.0_text_2"
+    ],
+    "sources": [
+      "{0} Text"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "hide",
+    "ids": [
+      "settings.hide",
+      "settings.hide_2"
+    ],
+    "sources": [
+      "Hide"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "show",
+    "ids": [
+      "ui.show",
+      "ui.show_2"
+    ],
+    "sources": [
+      "Show"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  },
+  {
+    "normalised": "0base",
+    "ids": [
+      "ui.0_base",
+      "ui.0_base_2"
+    ],
+    "sources": [
+      "{0} base"
+    ],
+    "match": "exact",
+    "note": "kept separate; context may require different wording"
+  }
+]

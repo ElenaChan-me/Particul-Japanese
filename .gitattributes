@@ -1,0 +1,23 @@
+# Normalise line endings in the repository, but check out the Windows script
+# files with CRLF. install.bat / uninstall.bat are run by cmd.exe on a player's
+# machine, so their line endings must not depend on how git happened to clone.
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets - never diffed, never line-ending converted.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.zip binary
+*.ttf binary
+*.otf binary
+
+# The translation database is a generated artefact; keep diffs readable but do
+# not let GitHub treat it as source when computing language statistics.
+translations/ja.json linguist-generated=true
+localization/*.json linguist-generated=true

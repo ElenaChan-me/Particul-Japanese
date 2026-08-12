@@ -1,0 +1,227 @@
+{
+  "_meta": {
+    "note": "Derived from tools/analyze_terms.py over the real corpus, not from a generic term list. Terms appearing in 3+ categories are the ones that must never drift.",
+    "canvasWidthLimit": 296,
+    "canvasNameFontPx": 14,
+    "canvasDescFontPx": 12
+  },
+
+  "Particle": {
+    "ja": "パーティクル",
+    "category": "core",
+    "context": "the game's basic resource; 15 occurrences across 4 categories",
+    "fixed": true,
+    "alternatives": ["粒子"],
+    "notes": "粒子 is the literal translation but reads as a physics textbook term. The game treats these as collectible resources, so the katakana form matches the idle-game register. Particle names themselves double as internal keys - translate at display time only."
+  },
+  "Particul": {
+    "ja": "Particul",
+    "category": "proper_noun",
+    "context": "game title, and the name of the first research node",
+    "fixed": true,
+    "notes": "Left in Latin script. It is the product name shown on the Steam store page; transliterating it would disconnect the MOD from the game players bought."
+  },
+  "Extractor": {
+    "ja": "採掘機",
+    "category": "core",
+    "context": "23 occurrences across 5 categories - the widest-spread term in the game",
+    "fixed": true,
+    "alternatives": ["エクストラクター"],
+    "notes": "3 characters vs 9 for the katakana form. Appears in research node names drawn on a 296px canvas card with no wrapping, so length is a hard constraint, not a preference."
+  },
+  "Mouse Drill": {
+    "ja": "マウスドリル",
+    "category": "core",
+    "context": "click-to-spawn mechanic",
+    "fixed": true
+  },
+  "Trader": {
+    "ja": "トレーダー",
+    "category": "core",
+    "context": "auto-seller unit",
+    "fixed": true,
+    "alternatives": ["商人"],
+    "notes": "商人 is shorter but the game's framing is financial (interest, hedge funds, negotiation), so the katakana form fits the register."
+  },
+  "Marketplace": {
+    "ja": "マーケット",
+    "category": "core",
+    "context": "screen name and research node 'The Marketplace'",
+    "fixed": true,
+    "alternatives": ["マーケットプレイス"],
+    "notes": "Shortened deliberately - it is a screen heading rendered at 2em."
+  },
+  "Research": {
+    "ja": "研究",
+    "category": "core",
+    "context": "noun and verb; 12 occurrences across 3 categories",
+    "fixed": true
+  },
+  "Research Lab": { "ja": "研究ラボ", "category": "core", "fixed": true },
+  "Lab Equipment": {
+    "ja": "実験設備",
+    "category": "research",
+    "context": "research line that speeds up research",
+    "fixed": true,
+    "notes": "ラボ設備 was rejected to avoid repeating ラボ from 研究ラボ, which is a different thing (the screen)."
+  },
+  "Slot Machine": { "ja": "スロットマシン", "category": "core", "fixed": true },
+  "Price Wheel": { "ja": "プライスホイール", "category": "core", "fixed": true },
+
+  "spin": {
+    "ja": "スピン",
+    "category": "mechanic",
+    "context": "Slot Machine action",
+    "fixed": true,
+    "acceptAlso": ["回"],
+    "notes": "The game consistently uses 'spin' for the Slot Machine and 'roll' for the Price Wheel. That distinction is preserved so upgrade descriptions mentioning both stay unambiguous. acceptAlso covers 回す, the natural Japanese verb used where a single sentence covers BOTH machines and neither noun fits."
+  },
+  "roll": {
+    "ja": "ロール",
+    "category": "mechanic",
+    "context": "Price Wheel action",
+    "fixed": true
+  },
+  "Overdrive": { "ja": "オーバードライブ", "category": "research", "fixed": true },
+  "Efficiency": { "ja": "効率", "category": "research", "fixed": true },
+  "Negotiation": { "ja": "交渉", "category": "mechanic", "fixed": true },
+  "Ascension": { "ja": "アセンション", "category": "mechanic", "fixed": true },
+  "Ascend": { "ja": "アセンド", "category": "mechanic", "fixed": true },
+  "Boost": {
+    "ja": "ブースト",
+    "category": "mechanic",
+    "fixed": true,
+    "skipWhenSourceMatches": ["to boost "],
+    "notes": "'to boost ' is one fragment of a sentence assembled with .concat(); its ブースト lands in the sibling fragment, so checking this fragment alone is meaningless."
+  },
+  "Gemstone": { "ja": "宝石", "category": "core", "fixed": true },
+
+  "jam": {
+    "ja": "詰まり",
+    "category": "mechanic",
+    "context": "extractor failure state; 'Jammed!' / 'jam chance'",
+    "fixed": true,
+    "alternatives": ["ジャム"],
+    "acceptAlso": ["詰ま"],
+    "notes": "ジャム is ambiguous in Japanese (reads as the food). 詰まり is immediately understood for machinery. acceptAlso covers the verb inflections 詰まる / 詰まった, which are the same term."
+  },
+  "drop chance": {
+    "ja": "ドロップ率",
+    "category": "mechanic",
+    "context": "19 occurrences of 'chance'",
+    "fixed": true,
+    "notes": "ドロップ率 is the established idle/gacha-game term; 排出率 is the formal alternative but less familiar in this genre."
+  },
+  "base price": { "ja": "基本価格", "category": "mechanic", "fixed": true },
+  "interest": {
+    "ja": "利息",
+    "category": "mechanic",
+    "fixed": true,
+    "acceptAlso": ["利率"],
+    "notes": "'interest rate' is the single compound 利率 in Japanese; splitting it into 利息 + レート would be wrong."
+  },
+  "rates": {
+    "ja": "レート",
+    "category": "mechanic",
+    "fixed": true,
+    "acceptAlso": ["利率"],
+    "notes": "レート for marketplace exchange rates; 利率 when the source says 'interest rates'."
+  },
+  "resource": { "ja": "資源", "category": "core", "fixed": true },
+  "score": { "ja": "スコア", "category": "ui", "fixed": true },
+  "ON": {
+    "ja": "入",
+    "category": "ui",
+    "context": "the 26px toggle badge beside Slot / Wheel",
+    "fixed": true,
+    "acceptAlso": ["オン"],
+    "notes": "The badge box is 26px wide, so the two-character オン wraps onto two lines. 入/切 are the conventional single-character Japanese forms for a hardware-style toggle and fit exactly. オン/オフ remain correct in prose, e.g. the 切替：オフ button."
+  },
+  "OFF": {
+    "ja": "切",
+    "category": "ui",
+    "context": "the 26px toggle badge beside Slot / Wheel",
+    "fixed": true,
+    "acceptAlso": ["オフ"],
+    "notes": "See ON."
+  },
+
+  "sell": { "ja": "売却", "category": "action", "fixed": true },
+  "buy": { "ja": "購入", "category": "action", "fixed": true },
+  "hire": { "ja": "雇用", "category": "action", "fixed": true },
+  "upgrade": {
+    "ja": "アップグレード",
+    "category": "action",
+    "fixed": true,
+    "alternatives": ["強化", "改良"],
+    "acceptAlso": ["アップ"],
+    "notes": "Must not alternate with 強化/改良 - those are different words and would read as a separate mechanic. アップ is permitted ONLY where the control is too narrow for the full form (the extractor speed button clipped at '速度アップグレー' in Phase 4 testing); it is a truncation of the same katakana term, not a synonym."
+  },
+  "slot": {
+    "ja": "枠",
+    "category": "ui",
+    "context": "'Extra Extractor Slot', 'Extra Trader Spot' - a capacity slot",
+    "fixed": true,
+    "acceptAlso": ["スロット"],
+    "skipWhenSourceMatches": ["Slot Machine", "Slot Spins", "Slot Column", "slot machine"],
+    "notes": "Two different meanings share one English word. The Slot Machine and its reels keep スロット; a capacity slot is 枠. The skip list marks the machine senses so the drift check does not demand 枠 there."
+  },
+  "Slot Column": {
+    "ja": "スロット列",
+    "category": "research",
+    "context": "adds a reel column to the Slot Machine",
+    "fixed": true
+  },
+
+  "Gambler": { "ja": "ギャンブラー", "category": "proper_noun", "fixed": true },
+  "Loyalty Program": {
+    "ja": "ロイヤリティ制度",
+    "category": "research",
+    "fixed": true,
+    "alternatives": ["ロイヤリティプログラム"],
+    "notes": "制度 keeps the node name at 8 characters; the katakana form is 11 and risks overflowing the research card title."
+  },
+  "Term Deposit": { "ja": "定期預金", "category": "research", "fixed": true },
+  "Investment Strategy": { "ja": "投資戦略", "category": "research", "fixed": true },
+  "Hedge Fund": { "ja": "ヘッジファンド", "category": "research", "fixed": true },
+  "Sell Capacity": { "ja": "売却容量", "category": "research", "fixed": true },
+  "Research Queue": { "ja": "研究キュー", "category": "research", "fixed": true },
+  "Parallel Research": { "ja": "並列研究", "category": "research", "fixed": true },
+  "Lubricants": { "ja": "潤滑剤", "category": "research", "fixed": true },
+  "Mastery": { "ja": "熟練", "category": "research", "fixed": true },
+
+  "sand":        { "ja": "砂",           "category": "particle", "internalId": "sand",        "fixed": true },
+  "iron":        { "ja": "鉄",           "category": "particle", "internalId": "iron",        "fixed": true,
+    "skipWhenSourceMatches": ["Iron Man"],
+    "notes": "The metal is 鉄, but the 'Iron Man' ascension is a proper noun rendered アイアンマン." },
+  "copper":      { "ja": "銅",           "category": "particle", "internalId": "copper",      "fixed": true },
+  "silver":      { "ja": "銀",           "category": "particle", "internalId": "silver",      "fixed": true },
+  "gold":        { "ja": "金",           "category": "particle", "internalId": "gold",        "fixed": true },
+  "emerald":     { "ja": "エメラルド",     "category": "particle", "internalId": "emerald",     "fixed": true },
+  "sapphire":    { "ja": "サファイア",     "category": "particle", "internalId": "sapphire",    "fixed": true },
+  "ruby":        { "ja": "ルビー",        "category": "particle", "internalId": "ruby",        "fixed": true },
+  "diamond":     { "ja": "ダイヤモンド",   "category": "particle", "internalId": "diamond",     "fixed": true },
+  "copium":      { "ja": "コーピウム",     "category": "particle", "internalId": "copium",      "fixed": true,
+    "notes": "Internet slang coinage, not a real element. Transliterated rather than glossed so the joke survives." },
+  "hopium":      { "ja": "ホーピウム",     "category": "particle", "internalId": "hopium",      "fixed": true },
+  "gamewinnium": { "ja": "ゲームウィニウム", "category": "particle", "internalId": "gamewinnium", "fixed": true,
+    "notes": "Invented end-game element. Must NOT be translated to a descriptive phrase such as 勝利元素." },
+
+  "Iron Man":              { "ja": "アイアンマン",   "category": "ascension", "internalId": "iron-man", "fixed": true },
+  "Merchant":              { "ja": "商人",         "category": "ascension", "internalId": "merchant", "fixed": true },
+  "Scientist":             { "ja": "科学者",        "category": "ascension", "internalId": "scientist", "fixed": true },
+  "Industrial Specialist": { "ja": "産業スペシャリスト", "category": "ascension", "internalId": "industry-specialist", "fixed": true,
+    "notes": "The game shows this as both 'Industrial Specialist' and 'Industry Specialist'; both map to the same Japanese." },
+
+  "year":  { "ja": "年",   "category": "unit", "fixed": true },
+  "month": { "ja": "ヶ月", "category": "unit", "fixed": true },
+  "hour":  { "ja": "時間", "category": "unit", "fixed": true },
+  "min":   { "ja": "分",   "category": "unit", "fixed": true },
+  "second": {
+    "ja": "秒",
+    "category": "unit",
+    "fixed": true,
+    "skipWhenSourceMatches": ["a second trader", "a second extractor", "second and", "sixth and seventh"],
+    "notes": "Only the time unit. English 'a second trader' is an ordinal and becomes 2人目, not 秒."
+  }
+}

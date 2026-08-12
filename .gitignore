@@ -1,0 +1,82 @@
+# =============================================================================
+# Particul Japanese Translation - repository exclusions
+#
+# This repository lives INSIDE the game folder, so the rules below are written
+# defensively: even if the repository root were ever moved up a level, no part
+# of the game could be committed by accident.
+# =============================================================================
+
+# --- The game itself ---------------------------------------------------------
+# particul-win32-x64/ is 447 MB and is not ours to redistribute.
+particul-win32-x64/
+SavesDir/
+*.exe
+*.dll
+*.pak
+*.pck
+*.asar
+*.node
+*.ldb
+*.dat
+*.bin
+
+# --- Copies of the game's own code -------------------------------------------
+# build/ holds beautified/extracted copies of the game bundle produced by
+# tools/ (renderer.pretty.js is 1.3 MB of the game's source). Publishing these
+# would be redistributing the game. Everything here is regenerable.
+build/
+
+# Created by install.bat on the player's machine, not source.
+backup/
+
+# --- Development-only diagnostics --------------------------------------------
+# mod/diagnostics.js reports runtime statistics to a loopback collector during
+# development. It is excluded from both the release package and this repository
+# so that nothing published can open a socket, and so it cannot be mistaken for
+# telemetry. bootstrap.js only requests it when mod.json sets debug:true, which
+# release builds never do.
+mod/diagnostics.js
+
+# --- Release artefacts -------------------------------------------------------
+# The release ZIP is attached to a GitHub Release, not committed.
+dist/
+*.zip
+
+# --- Claude Code -------------------------------------------------------------
+CLAUDE.md
+.claude/
+.claude*/
+
+# --- Secrets -----------------------------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+credentials.json
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+
+# --- Runtime diagnostics -----------------------------------------------------
+# Captured from the running game; contains absolute local paths.
+*.jsonl
+*.log
+
+# --- Editor / OS -------------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
+*.tmp

@@ -1,0 +1,82 @@
+Particul Japanese Translation (particul-japanese)
+Unofficial fan-made Japanese localisation for the game "Particul".
+
+================================================================================
+1. WHAT THIS LICENCE COVERS
+================================================================================
+
+This licence applies ONLY to the files authored by this project:
+
+  - the translation data          (translations/ja.json, localization/*)
+  - the runtime translation code  (mod/*.js)
+  - the installer scripts         (install.bat, uninstall.bat)
+  - the documentation             (README.md, CHANGELOG.md, docs/*)
+  - the development tooling       (tools/*)
+
+It does NOT cover, and this project makes no claim over, any part of the game
+Particul itself.
+
+================================================================================
+2. LICENCE (MIT)
+================================================================================
+
+Copyright (c) 2026 Particul Japanese Translation contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+================================================================================
+3. THE GAME
+================================================================================
+
+Particul and all of its assets, code, artwork, audio and trademarks are the
+property of their respective rights holder (the game is credited to
+Ilya Lopukhin).
+
+This project is an unofficial, fan-made translation. It is NOT affiliated with,
+authorised by, endorsed by, or sponsored by the game's developer or publisher.
+
+No part of the game is redistributed by this project. This package contains no
+game executable, no game library, no game asset archive, no shader, no audio,
+no image and no save data. Users must obtain Particul themselves through Steam.
+
+The MOD does not modify the game's program code. It adds one <script> line to
+the game's index.html and provides its own files alongside; uninstalling
+restores that file byte-for-byte.
+
+================================================================================
+4. FONTS
+================================================================================
+
+This package contains NO font files.
+
+The game ships with the "Home Video" typeface by GGBotNet, released under
+Creative Commons Zero v1.0 Universal (CC0). That font has no Japanese glyphs,
+so Japanese text is rendered by falling back to a font already installed on the
+user's system (for example Yu Gothic UI, Meiryo or MS Gothic on Windows).
+
+Because no font is bundled or redistributed, no additional font licence applies
+to this package.
+
+================================================================================
+5. TRANSLATION TEXT
+================================================================================
+
+The Japanese translations are an original creative work of this project and are
+covered by the MIT licence above. The English source strings they correspond to
+remain the property of the game's rights holder and are included only as lookup
+keys, which is necessary for the MOD to function.

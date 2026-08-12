@@ -1,0 +1,4923 @@
+[
+  {
+    "id": "particle.sand",
+    "source": "sand",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=1; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.iron",
+    "source": "iron",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=2; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.copper",
+    "source": "copper",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=3; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.silver",
+    "source": "silver",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=4; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.gold",
+    "source": "gold",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=5; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.emerald",
+    "source": "emerald",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=6; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.sapphire",
+    "source": "sapphire",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=7; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.ruby",
+    "source": "ruby",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=8; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.diamond",
+    "source": "diamond",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=9; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.copium",
+    "source": "copium",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=10; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.hopium",
+    "source": "hopium",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=11; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.gamewinnium",
+    "source": "gamewinnium",
+    "translation": "",
+    "category": "particle",
+    "context": "particle id=12; ALSO USED AS AN INTERNAL KEY - translate at display time only, never in save data",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.sand.name",
+    "source": "sand",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'name'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "canvas.popup.crit",
+    "source": "crit",
+    "translation": "",
+    "category": "canvas",
+    "context": "floating text pushed onto the overlay canvas via pushText()",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "canvas.popup.jammed",
+    "source": "jammed!",
+    "translation": "",
+    "category": "canvas",
+    "context": "floating text pushed onto the overlay canvas via pushText()",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "canvas.popup.interest",
+    "source": "$ interest",
+    "translation": "",
+    "category": "canvas",
+    "context": "floating text pushed onto the overlay canvas via pushText()",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.boot.name",
+    "source": "boot",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'name'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.all_boots_re_spin",
+    "source": "ALL BOOTS... RE-SPIN!",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y.scale-container > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.jackpot",
+    "source": "JACKPOT!",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y.scale-container > y.boosted",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.super",
+    "source": "SUPER",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > y.boosted - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.mega",
+    "source": "MEGA",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > y.boosted - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.ultra",
+    "source": "ULTRA",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > y.boosted - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "menu.close",
+    "source": "Close",
+    "translation": "",
+    "category": "menu",
+    "context": "y.scale-container > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "gambling.re_spin_0",
+    "source": "Re-spin! ({0})",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.scale-container > y > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Re-spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "a?\"MAX\":Ke(i)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "a?\"MAX\":Ke(i)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.free",
+    "source": "Free",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y > button - one branch of a conditional; alternatives: ['MAX']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.max_2",
+    "source": "MAX",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y > button - one branch of a conditional; alternatives: ['Free']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "research.particul.description",
+    "source": "Shows all particles, their drop chances, and their prices",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'particul' (Particul); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.particul.name",
+    "source": "Particul",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'particul'; requires=none",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.marketplace.description",
+    "source": "Unlocks exchanging common resources for rarer ones. Fair rates!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'marketplace' (The Marketplace); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.marketplace.name",
+    "source": "The Marketplace",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'marketplace'; requires=['particul']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.interest-1.description",
+    "source": "Earn 1% interest on your balance at the end of each year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'interest-1' (Term Deposit); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.interest-1.name",
+    "source": "Term Deposit",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'interest-1'; requires=['marketplace']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.interest-2.description",
+    "source": "Earn 3% interest on your balance at the end of each year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'interest-2' (Investment Strategy); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.interest-2.name",
+    "source": "Investment Strategy",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'interest-2'; requires=['interest-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.interest-3.description",
+    "source": "Earn 5% interest on your balance at the end of each year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'interest-3' (Hedge Fund); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.interest-3.name",
+    "source": "Hedge Fund",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'interest-3'; requires=['interest-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.slot-machine.description",
+    "source": "Allows you to spin the machine for increasing resource drop chances",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'slot-machine' (Slot Machine); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.slot-machine.name",
+    "source": "Slot Machine",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'slot-machine'; requires=['particul']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.loyalty-program.description",
+    "source": "Reduces the cost of the Slot Machine spin and Price Wheel roll one step back each year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'loyalty-program' (Loyalty Program); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.loyalty-program.name",
+    "source": "Loyalty Program",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'loyalty-program'; requires=['slot-machine']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.loyalty-program-2.description",
+    "source": "Reduces the cost of the Slot Machine spin and Price Wheel roll two steps back each year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'loyalty-program-2' (Loyalty Program II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.loyalty-program-2.name",
+    "source": "Loyalty Program II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'loyalty-program-2'; requires=['loyalty-program']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.loyalty-program-3.description",
+    "source": "Reduces the cost of the Slot Machine spin and Price Wheel to base price each year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'loyalty-program-3' (Loyalty Program III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.loyalty-program-3.name",
+    "source": "Loyalty Program III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'loyalty-program-3'; requires=['loyalty-program-2', 'extractor-overdrive-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.professional-gambler-1.description",
+    "source": "Automatically spins the Slot Machine and Price Wheel once per year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'professional-gambler-1' (Professional Gambler); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.professional-gambler-1.name",
+    "source": "Professional Gambler",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'professional-gambler-1'; requires=['loyalty-program-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.professional-gambler-2.description",
+    "source": "Automatically spins the Slot Machine and Price Wheel twice per year",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'professional-gambler-2' (Professional Gambler II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.professional-gambler-2.name",
+    "source": "Professional Gambler II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'professional-gambler-2'; requires=['professional-gambler-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.professional-gambler-3.description",
+    "source": "Automatically spins the Slot Machine and Price Wheel when you have enough money",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'professional-gambler-3' (Professional Gambler III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.professional-gambler-3.name",
+    "source": "Professional Gambler III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'professional-gambler-3'; requires=['professional-gambler-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.market-negotiation.description",
+    "source": "Adds the ability to negotiate marketplace rates",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'market-negotiation' (Market Negotiation); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.market-negotiation.name",
+    "source": "Market Negotiation",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'market-negotiation'; requires=['marketplace']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-1.description",
+    "source": "Improves your negotiation skills a bit",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'negotiation-mastery-1' (Negotiation Mastery); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-1.name",
+    "source": "Negotiation Mastery",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'negotiation-mastery-1'; requires=['market-negotiation']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-2.description",
+    "source": "Improves your negotiation skills considerably",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'negotiation-mastery-2' (Negotiation Mastery II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-2.name",
+    "source": "Negotiation Mastery II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'negotiation-mastery-2'; requires=['negotiation-mastery-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-3.description",
+    "source": "Improves your negotiation skills greatly",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'negotiation-mastery-3' (Negotiation Mastery III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-3.name",
+    "source": "Negotiation Mastery III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'negotiation-mastery-3'; requires=['negotiation-mastery-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-4.description",
+    "source": "Improves your negotiation skills tremendously",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'negotiation-mastery-4' (Negotiation Mastery IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-4.name",
+    "source": "Negotiation Mastery IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'negotiation-mastery-4'; requires=['negotiation-mastery-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-5.description",
+    "source": "Makes you a master negotiator",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'negotiation-mastery-5' (Negotiation Mastery V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.negotiation-mastery-5.name",
+    "source": "Negotiation Mastery V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'negotiation-mastery-5'; requires=['negotiation-mastery-5']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.price-wheel.description",
+    "source": "Enables spinning the price wheel to raise prices for resources",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'price-wheel' (Price Wheel); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.price-wheel.name",
+    "source": "Price Wheel",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'price-wheel'; requires=['marketplace', 'slot-machine']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-1.description",
+    "source": "Improves the Slot Machine spins and Price Wheel rolls slightly",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'better-rolls-1' (Better Rolls); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-1.name",
+    "source": "Better Rolls",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'better-rolls-1'; requires=['price-wheel', 'loyalty-program']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-2.description",
+    "source": "Improves the Slot Machine spins and Price Wheel rolls significantly",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'better-rolls-2' (Better Rolls II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-2.name",
+    "source": "Better Rolls II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'better-rolls-2'; requires=['better-rolls-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-3.description",
+    "source": "Improves the Slot Machine spins and Price Wheel rolls substantially",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'better-rolls-3' (Better Rolls III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-3.name",
+    "source": "Better Rolls III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'better-rolls-3'; requires=['better-rolls-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-4.description",
+    "source": "Greatly improves the Slot Machine spins and Price Wheel rolls",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'better-rolls-4' (Better Rolls IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-4.name",
+    "source": "Better Rolls IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'better-rolls-4'; requires=['better-rolls-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-5.description",
+    "source": "Dramatically improves the Slot Machine spins and Price Wheel rolls",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'better-rolls-5' (Better Rolls V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.better-rolls-5.name",
+    "source": "Better Rolls V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'better-rolls-5'; requires=['better-rolls-4']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-slots-1.description",
+    "source": "Adds another column to the Slot Machine",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-slots-1' (Extra Slot Column); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-slots-1.name",
+    "source": "Extra Slot Column",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-slots-1'; requires=['loyalty-program']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-slots-2.description",
+    "source": "Adds one more column to the Slot Machine",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-slots-2' (Extra Slot Column II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-slots-2.name",
+    "source": "Extra Slot Column II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-slots-2'; requires=['extra-slots-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-slots-3.description",
+    "source": "Adds yet another column to the Slot Machine",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-slots-3' (Extra Slot Column III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-slots-3.name",
+    "source": "Extra Slot Column III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-slots-3'; requires=['extra-slots-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-1.description",
+    "source": "Increases the number of particles that can be manually sold at once to 50",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'sell-capacity-1' (Sell Capacity); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-1.name",
+    "source": "Sell Capacity",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'sell-capacity-1'; requires=['trader-overdrive-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-2.description",
+    "source": "Increases the number of particles that can be manually sold at once to 100",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'sell-capacity-2' (Sell Capacity II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-2.name",
+    "source": "Sell Capacity II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'sell-capacity-2'; requires=['sell-capacity-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-3.description",
+    "source": "Increases the number of particles that can be manually sold at once to 200",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'sell-capacity-3' (Sell Capacity III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-3.name",
+    "source": "Sell Capacity III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'sell-capacity-3'; requires=['sell-capacity-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-4.description",
+    "source": "Increases the number of particles that can be manually sold at once to 500",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'sell-capacity-4' (Sell Capacity IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-4.name",
+    "source": "Sell Capacity IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'sell-capacity-4'; requires=['sell-capacity-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-5.description",
+    "source": "Increases the number of particles that can be manually sold at once to 1000",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'sell-capacity-5' (Sell Capacity V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.sell-capacity-5.name",
+    "source": "Sell Capacity V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'sell-capacity-5'; requires=['sell-capacity-4']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.trader-overdrive-1.description",
+    "source": "Gives the trader a small chance to make a critical trade. Also gives a smaller chance  to critically fail the trade",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'trader-overdrive-1' (Trader Overdrive); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.trader-overdrive-1.name",
+    "source": "Trader Overdrive",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'trader-overdrive-1'; requires=['market-negotiation']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.trader-overdrive-2.description",
+    "source": "Improves Trader Overdive critical chance slightly",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'trader-overdrive-2' (Trader Overdrive II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.trader-overdrive-2.name",
+    "source": "Trader Overdrive II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'trader-overdrive-2'; requires=['trader-overdrive-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.trader-overdrive-3.description",
+    "source": "Improves Trader Overdive critical chance further",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'trader-overdrive-3' (Trader Overdrive III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.trader-overdrive-3.name",
+    "source": "Trader Overdrive III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'trader-overdrive-3'; requires=['trader-overdrive-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-1.description",
+    "source": "Allows hiring a second trader!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-seller-slot-1' (Extra Trader Spot); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-1.name",
+    "source": "Extra Trader Spot",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-seller-slot-1'; requires=['trader-overdrive-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-2.description",
+    "source": "Allows hiring a third trader!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-seller-slot-2' (Extra Trader Spot II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-2.name",
+    "source": "Extra Trader Spot II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-seller-slot-2'; requires=['extra-seller-slot-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-3.description",
+    "source": "Allows hiring a fourth and fifth trader!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-seller-slot-3' (Extra Trader Spots III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-3.name",
+    "source": "Extra Trader Spots III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-seller-slot-3'; requires=['extra-seller-slot-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-4.description",
+    "source": "Allows hiring a sixth and seventh trader!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-seller-slot-4' (Extra Trader Spots IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-4.name",
+    "source": "Extra Trader Spots IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-seller-slot-4'; requires=['extra-seller-slot-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-5.description",
+    "source": "Unlocks three extra trader slots, up to 10!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-seller-slot-5' (Extra Trader Spots V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-seller-slot-5.name",
+    "source": "Extra Trader Spots V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-seller-slot-5'; requires=['extra-seller-slot-4']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-1.description",
+    "source": "Speeds up research time by 25%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'research-speed-1' (Lab Equipment); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-1.name",
+    "source": "Lab Equipment",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'research-speed-1'; requires=['particul']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-2.description",
+    "source": "Speeds up research time by 50%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'research-speed-2' (Lab Equipment II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-2.name",
+    "source": "Lab Equipment II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'research-speed-2'; requires=['research-speed-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-3.description",
+    "source": "Research  twice as fast",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'research-speed-3' (Lab Equipment III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-3.name",
+    "source": "Lab Equipment III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'research-speed-3'; requires=['research-speed-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-4.description",
+    "source": "Speeds up research time by 150%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'research-speed-4' (Lab Equipment IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-4.name",
+    "source": "Lab Equipment IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'research-speed-4'; requires=['research-speed-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-5.description",
+    "source": "Speeds up research time by 200%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'research-speed-5' (Lab Equipment V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.research-speed-5.name",
+    "source": "Lab Equipment V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'research-speed-5'; requires=['research-speed-4']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.research-queue.description",
+    "source": "Allows you to queue research",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'research-queue' (Research Queue); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.research-queue.name",
+    "source": "Research Queue",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'research-queue'; requires=['research-speed-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.parallel-research.description",
+    "source": "Allows running 2 researches in parallel at 75% speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'parallel-research' (Parallel Research); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.parallel-research.name",
+    "source": "Parallel Research",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'parallel-research'; requires=['research-queue', 'research-speed-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-1.description",
+    "source": "Increases Extractor speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-efficiency-1' (Extractor Efficiency); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-1.name",
+    "source": "Extractor Efficiency",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-efficiency-1'; requires=['particul']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-2.description",
+    "source": "Increases Extractor speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-efficiency-2' (Extractor Efficiency II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-2.name",
+    "source": "Extractor Efficiency II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-efficiency-2'; requires=['extractor-efficiency-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-3.description",
+    "source": "Increases Extractor speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-efficiency-3' (Extractor Efficiency III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-3.name",
+    "source": "Extractor Efficiency III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-efficiency-3'; requires=['extractor-efficiency-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-4.description",
+    "source": "Increases Extractor speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-efficiency-4' (Extractor Efficiency IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-4.name",
+    "source": "Extractor Efficiency IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-efficiency-4'; requires=['extractor-efficiency-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-5.description",
+    "source": "Increases Extractor speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-efficiency-5' (Extractor Efficiency V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-efficiency-5.name",
+    "source": "Extractor Efficiency V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-efficiency-5'; requires=['extractor-efficiency-4']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-overdrive-1.description",
+    "source": "Gives the extractor a small chance to mine two particles at once. Also gives a smaller chance to jam for 0.5s",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-overdrive-1' (Extractor Overdrive); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-overdrive-1.name",
+    "source": "Extractor Overdrive",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-overdrive-1'; requires=['extractor-efficiency-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-overdrive-2.description",
+    "source": "Gives extractor a small chance to mine two particles at the same time. Also gives a smaller chance for extractor to jam for 0.5s",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-overdrive-2' (Extractor Overdrive II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-overdrive-2.name",
+    "source": "Extractor Overdrive II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-overdrive-2'; requires=['extractor-overdrive-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-overdrive-3.description",
+    "source": "Gives extractor a small chance to mine two particles at the same time. Also gives a smaller chance for extractor to jam for 0.5s",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extractor-overdrive-3' (Extractor Overdrive III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extractor-overdrive-3.name",
+    "source": "Extractor Overdrive III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extractor-overdrive-3'; requires=['extractor-overdrive-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.lubricant-1.description",
+    "source": "Reduces the jam chance by a third",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'lubricant-1' (Lubricants); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.lubricant-1.name",
+    "source": "Lubricants",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'lubricant-1'; requires=['extractor-overdrive-3', 'extra-clicker-slot-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.lubricant-2.description",
+    "source": "Reduces the jam chance by two thirds",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'lubricant-2' (Lubricants II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.lubricant-2.name",
+    "source": "Lubricants II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'lubricant-2'; requires=['lubricant-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.lubricant-3.description",
+    "source": "Eliminates Extractor jamming problems!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'lubricant-3' (Lubricants III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.lubricant-3.name",
+    "source": "Lubricants III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'lubricant-3'; requires=['lubricant-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-1.description",
+    "source": "Allows buying a second extractor!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-clicker-slot-1' (Extra Extractor Slot); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-1.name",
+    "source": "Extra Extractor Slot",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-clicker-slot-1'; requires=['extractor-overdrive-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-2.description",
+    "source": "Allows buying a third extractor!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-clicker-slot-2' (Extra Extractor Slot II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-2.name",
+    "source": "Extra Extractor Slot II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-clicker-slot-2'; requires=['extra-clicker-slot-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-3.description",
+    "source": "Allows buying a fourth and fifth extractor!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-clicker-slot-3' (Extra Extractor Slots III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-3.name",
+    "source": "Extra Extractor Slots III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-clicker-slot-3'; requires=['extra-clicker-slot-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-4.description",
+    "source": "Allows buying a sixth and seventh extractor!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-clicker-slot-4' (Extra Extractor Slots IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-4.name",
+    "source": "Extra Extractor Slots IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-clicker-slot-4'; requires=['extra-clicker-slot-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-5.description",
+    "source": "Unlocks three extra extractor slots, up to 10!",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'extra-clicker-slot-5' (Extra Extractor Slots V); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.extra-clicker-slot-5.name",
+    "source": "Extra Extractor Slots V",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'extra-clicker-slot-5'; requires=['extra-clicker-slot-4']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill.description",
+    "source": "Lets you hold the mouse button to spawn new particles",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'mouse-drill' (Mouse Drill); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill.name",
+    "source": "Mouse Drill",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'mouse-drill'; requires=['extractor-efficiency-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-1.description",
+    "source": "Increases Mouse Drill speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'mouse-drill-speed-1' (Mouse Drill Speed I); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-1.name",
+    "source": "Mouse Drill Speed I",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'mouse-drill-speed-1'; requires=['mouse-drill', 'research-speed-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-2.description",
+    "source": "Increases Mouse Drill speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'mouse-drill-speed-2' (Mouse Drill Speed II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-2.name",
+    "source": "Mouse Drill Speed II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'mouse-drill-speed-2'; requires=['mouse-drill-speed-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-3.description",
+    "source": "Increases Mouse Drill speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'mouse-drill-speed-3' (Mouse Drill Speed III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-3.name",
+    "source": "Mouse Drill Speed III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'mouse-drill-speed-3'; requires=['mouse-drill-speed-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-4.description",
+    "source": "Increases Mouse Drill speed",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'mouse-drill-speed-4' (Mouse Drill Speed IV); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.mouse-drill-speed-4.name",
+    "source": "Mouse Drill Speed IV",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'mouse-drill-speed-4'; requires=['mouse-drill-speed-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.gemstone-mastery-1.description",
+    "source": "Improves the base drop chance of all gemstones by 15%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'gemstone-mastery-1' (Gemstone Mastery); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.gemstone-mastery-1.name",
+    "source": "Gemstone Mastery",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'gemstone-mastery-1'; requires=['extractor-efficiency-3', 'research-speed-3']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.gemstone-mastery-2.description",
+    "source": "Improves the base drop chance of all gemstones by 25%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'gemstone-mastery-2' (Gemstone Mastery II); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.gemstone-mastery-2.name",
+    "source": "Gemstone Mastery II",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'gemstone-mastery-2'; requires=['gemstone-mastery-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.gemstone-mastery-3.description",
+    "source": "Improves the base drop chance of all gemstones by 50%",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'gemstone-mastery-3' (Gemstone Mastery III); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.gemstone-mastery-3.name",
+    "source": "Gemstone Mastery III",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'gemstone-mastery-3'; requires=['gemstone-mastery-2']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.hope-cope-technology.description",
+    "source": "Unlocks two special particles: hopium and copium",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'hope-cope-technology' (Hope/Cope Technology); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.hope-cope-technology.name",
+    "source": "Hope/Cope Technology",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'hope-cope-technology'; requires=['gemstone-mastery-1']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "research.gamewinnium.description",
+    "source": "Unlocks the Gamewinnium, the final particle which wins the game when dropped. Copium can speed up this research, and Hopium can increase the chances of this particle to drop",
+    "translation": "",
+    "category": "research_description",
+    "context": "tooltip body for research 'gamewinnium' (The Gamewinnium); wrapped by the game at 296px using space splitting",
+    "complexity": "medium",
+    "priority": "P3",
+    "fragment": false
+  },
+  {
+    "id": "research.gamewinnium.name",
+    "source": "The Gamewinnium",
+    "translation": "",
+    "category": "research_name",
+    "context": "research tree node 'gamewinnium'; requires=['hope-cope-technology']",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.researched",
+    "source": "Researched",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.boot.name_2",
+    "source": "boot",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'name'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.all_boots_re_spin_2",
+    "source": "ALL BOOTS... RE-SPIN!",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.jackpot_2",
+    "source": "JACKPOT!",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y.boosted",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.super_2",
+    "source": "SUPER",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.boosted - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.mega_2",
+    "source": "MEGA",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.boosted - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.ultra_2",
+    "source": "ULTRA",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.boosted - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.spin_0",
+    "source": "Spin! ({0})",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "U?\"MAX\":Xn(u)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "U?\"MAX\":Xn(u)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.free_2",
+    "source": "Free",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > button - one branch of a conditional; alternatives: ['MAX']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.max_3",
+    "source": "MAX",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > button - one branch of a conditional; alternatives: ['Free']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.zero_t_t",
+    "source": "zero T_T",
+    "translation": "",
+    "category": "ui",
+    "context": "y > span - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.01_base_price",
+    "source": "{0}+{1}% base price",
+    "translation": "",
+    "category": "ui",
+    "context": "y > span > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[x.id-1],style:{height:24,width:24,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "type": "text",
+        "value": "+"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "100*x.roll"
+      },
+      {
+        "type": "text",
+        "value": "% base price"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[x.id-1],style:{height:24,width:24,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "index": 1,
+        "source": "100*x.roll"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "gambling.spin_0_2",
+    "source": "Spin! ({0})",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "nr(c)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "nr(c)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.free_3",
+    "source": "Free",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > button - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.industry-specialist.name",
+    "source": "Industrial Specialist",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'name' of 'industry-specialist'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.gambling.industry-specialist.prosDescription",
+    "source": "Start with 3 additional extractors mining 10 particles per second, Extractor Efficiency and Extractor Overdrive. You can have 13 extractor slots.",
+    "translation": "",
+    "category": "gambling",
+    "context": "data-table field 'prosDescription' of 'industry-specialist'",
+    "complexity": "medium",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.particle.all_base_chances_for_par.consDescription",
+    "source": "All base chances for particles drop +50%",
+    "translation": "",
+    "category": "particle",
+    "context": "data-table field 'consDescription'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.gambling.gambler.name",
+    "source": "Gambler",
+    "translation": "",
+    "category": "gambling",
+    "context": "data-table field 'name' of 'gambler'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.marketplace.gambler.prosDescription",
+    "source": "Start with 100000$ and Slot Machine, Price Wheel, Market Negotiation, Loyalty Programm researched. Slot Machine spin and Price wheel roll speed is increased.",
+    "translation": "",
+    "category": "marketplace",
+    "context": "data-table field 'prosDescription' of 'gambler'",
+    "complexity": "medium",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.marketplace.all_base_base_prices_for.consDescription",
+    "source": "All base base prices for particles -50%",
+    "translation": "",
+    "category": "marketplace",
+    "context": "data-table field 'consDescription'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ascension.scientist.name",
+    "source": "Scientist",
+    "translation": "",
+    "category": "ascension",
+    "context": "data-table field 'name' of 'scientist'",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "data.research.scientist.prosDescription",
+    "source": "Start with Lab Equipment III, Research Queue and Parallel Research. All researches cost -50%",
+    "translation": "",
+    "category": "research",
+    "context": "data-table field 'prosDescription' of 'scientist'",
+    "complexity": "medium",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.scientist.consDescription",
+    "source": "One month takes twice as long in real time",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'consDescription' of 'scientist'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ascension.iron-man.name",
+    "source": "Iron Man",
+    "translation": "",
+    "category": "ascension",
+    "context": "data-table field 'name' of 'iron-man'",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "data.particle.iron-man.prosDescription",
+    "source": "Remove Sand from the game. Iron becomes the base particle with 1 in 1 chance to drop. Iron base price +200%",
+    "translation": "",
+    "category": "particle",
+    "context": "data-table field 'prosDescription' of 'iron-man'",
+    "complexity": "medium",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.marketplace.iron-man.consDescription",
+    "source": "All Marketplace rates x100",
+    "translation": "",
+    "category": "marketplace",
+    "context": "data-table field 'consDescription' of 'iron-man'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ascension.merchant.name",
+    "source": "Merchant",
+    "translation": "",
+    "category": "ascension",
+    "context": "data-table field 'name' of 'merchant'",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "data.marketplace.merchant.prosDescription",
+    "source": "Start with two traders selling twice per second, Term Deposit, Trader Overdrive, Extractor Efficiency and Mouse Drill IV. Your interest rates are doubled",
+    "translation": "",
+    "category": "marketplace",
+    "context": "data-table field 'prosDescription' of 'merchant'",
+    "complexity": "medium",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.extractor.all_extractors_and_their.consDescription",
+    "source": "All Extractors and their upgrades cost x5",
+    "translation": "",
+    "category": "extractor",
+    "context": "data-table field 'consDescription'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ascension.choose_one",
+    "source": "Choose one",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > h1",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ascension.ascend",
+    "source": "Ascend!",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ascension.gamewinnium_is_mined",
+    "source": "GAMEWINNIUM IS MINED!",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "stats.total_score",
+    "source": "Total score:",
+    "translation": "",
+    "category": "stats",
+    "context": "y.scale-container > y > y > b",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ui.item",
+    "source": "Item",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.mined",
+    "source": "Mined",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.sold",
+    "source": "Sold",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.bought",
+    "source": "Bought",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.slot_spins",
+    "source": "Slot Spins – ",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y#stat-slotspins > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "gambling.wheel_rolls",
+    "source": "Wheel Rolls – ",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y#stat-wheelrolls > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "marketplace.market_negotiations",
+    "source": "Market Negotiations – ",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y > y#stat-negotiations > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "stats.playtime",
+    "source": "Playtime",
+    "translation": "",
+    "category": "stats",
+    "context": "y.scale-container > y > y#stat-playtime > span",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ui.h",
+    "source": " h ",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y#stat-playtime > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' min)', ' years ', ' months ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.min",
+    "source": " min)",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y#stat-playtime > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' years ', ' months ', ' h ']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months",
+    "source": " months (",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y#stat-playtime > span - one branch of a conditional; alternatives: [' seconds)', ' years ', ' min)', ' years ', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months_2",
+    "source": " months ",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y#stat-playtime > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' min)', ' years ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.seconds",
+    "source": " seconds)",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y#stat-playtime > span - one branch of a conditional; alternatives: [' months (', ' years ', ' months (', ' min)', ' years ', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.years",
+    "source": " years ",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y#stat-playtime > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' months (', ' min)', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "stats.score_x_0",
+    "source": "score x {0}",
+    "translation": "",
+    "category": "stats",
+    "context": "y.scale-container > y > y#stat-playtime > span",
+    "complexity": "high",
+    "priority": "P2",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "score x "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "gr(parseInt((o.playtime/12).toFixed()))"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "gr(parseInt((o.playtime/12).toFixed()))"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "menu.continue_2",
+    "source": "Continue",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y.scale-container > y#endgame-actions > button - one branch of a conditional; alternatives: ['New Game']",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "menu.new_game_2",
+    "source": "New Game",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y.scale-container > y#endgame-actions > button - one branch of a conditional; alternatives: ['Continue']",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "gambling.select_max_spins_per_year",
+    "source": "Select Max Spins per year",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.0_spins_per_year",
+    "source": "{0} spins per year",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "0==c?\"unlimited\":c"
+      },
+      {
+        "type": "text",
+        "value": " spins per year"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "0==c?\"unlimited\":c"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.unlimited",
+    "source": "unlimited",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.select",
+    "source": "Select",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.select_seller_item",
+    "source": "Select Seller Item",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.select_2",
+    "source": "Select",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "menu.close_2",
+    "source": "close",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "particle.select_resource_to_increase_chance",
+    "source": "Select Resource to increase chance",
+    "translation": "",
+    "category": "particle",
+    "context": "y > y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.all_chances_are_maxxed",
+    "source": "All chances are maxxed!",
+    "translation": "",
+    "category": "particle",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "research.0_1_available",
+    "source": "{0} {1} available",
+    "translation": "",
+    "category": "research",
+    "context": "y > y > y.scale-container > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": " available"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "particle.use_0_1to_increase_2_chance_by_3",
+    "source": "Use {0} {1}To increase {2} chance by {3}",
+    "translation": "",
+    "category": "particle",
+    "context": "y.scale-container > <Component> > <Component> > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Use "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": "To increase "
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "e.createElement(\"img\",{src:Le[c-1],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": " chance by "
+      },
+      {
+        "type": "expression",
+        "index": 3,
+        "source": "100*h"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      },
+      {
+        "index": 2,
+        "source": "e.createElement(\"img\",{src:Le[c-1],style:{height:32,width:32}})"
+      },
+      {
+        "index": 3,
+        "source": "100*h"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}",
+      "{3}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "particle.chance",
+    "source": "Chance+",
+    "translation": "",
+    "category": "particle",
+    "context": "y.scale-container > <Component> > <Component> > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.dump_all_hopium_for_10000_per_piece",
+    "source": "Dump all Hopium for 10000$ per piece",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > <Component> > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "stats.stats",
+    "source": "Stats",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "menu.close_3",
+    "source": "close",
+    "translation": "",
+    "category": "menu",
+    "context": "y.scale-container > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "stats.playtime_2",
+    "source": "Playtime – ",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.h_2",
+    "source": " h ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' min)', ' years ', ' months ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.min_2",
+    "source": " min)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' years ', ' months ', ' h ']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months_3",
+    "source": " months (",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional; alternatives: [' seconds)', ' years ', ' min)', ' years ', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months_4",
+    "source": " months ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' min)', ' years ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.seconds_2",
+    "source": " seconds)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional; alternatives: [' months (', ' years ', ' months (', ' min)', ' years ', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.years_2",
+    "source": " years ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' months (', ' min)', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "gambling.total_slot_spins",
+    "source": "Total Slot Spins – ",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "gambling.total_wheel_rolls",
+    "source": "Total Wheel Rolls – ",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "marketplace.total_market_negotiations",
+    "source": "Total Market Negotiations – ",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.item_2",
+    "source": "Item",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "stats.total_mined",
+    "source": "Total Mined",
+    "translation": "",
+    "category": "stats",
+    "context": "y.scale-container > y > y > y",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "stats.total_sold",
+    "source": "Total Sold",
+    "translation": "",
+    "category": "stats",
+    "context": "y.scale-container > y > y > y",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "stats.total_bought",
+    "source": "Total Bought",
+    "translation": "",
+    "category": "stats",
+    "context": "y.scale-container > y > y > y",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "stats.run_history",
+    "source": "Run History",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "menu.close_4",
+    "source": "close",
+    "translation": "",
+    "category": "menu",
+    "context": "y.scale-container > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "menu.no_runs_recorded_yet",
+    "source": "No runs recorded yet",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y.scale-container > y > span",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "stats.playtime_0",
+    "source": "Playtime: {0}",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y.scale-container > y.card > span",
+    "complexity": "high",
+    "priority": "P2",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Playtime: "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "function(e){if(e<12)return\"\".concat(e,\" months (\").concat(5*e,\" seconds)\");var t=(e/12).toFixed();if(t<60)return\"\".conca..."
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "function(e){if(e<12)return\"\".concat(e,\" months (\").concat(5*e,\" seconds)\");var t=(e/12).toFixed();if(t<60)return\"\".conca..."
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.h_3",
+    "source": " h ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y.card > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' min)', ' years ', ' months ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.min_3",
+    "source": " min)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y.card > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' years ', ' months ', ' h ']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months_5",
+    "source": " months (",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y.card > span - one branch of a conditional; alternatives: [' seconds)', ' years ', ' min)', ' years ', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months_6",
+    "source": " months ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y.card > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' years ', ' months (', ' min)', ' years ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.seconds_3",
+    "source": " seconds)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y.card > span - one branch of a conditional; alternatives: [' months (', ' years ', ' months (', ' min)', ' years ', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.years_3",
+    "source": " years ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y.card > span - one branch of a conditional; alternatives: [' months (', ' seconds)', ' months (', ' min)', ' months ', ' h ', ' min)']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "stats.total_score_0",
+    "source": "Total Score: {0}",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y.scale-container > y.card > span",
+    "complexity": "high",
+    "priority": "P2",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Total Score: "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.totalScore"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.totalScore"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "settings.select_monitor",
+    "source": "Select Monitor",
+    "translation": "",
+    "category": "settings",
+    "context": "y > y > y.scale-container > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.select_window_mode",
+    "source": "Select Window Mode",
+    "translation": "",
+    "category": "settings",
+    "context": "y > y > y.scale-container > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.fullscreen",
+    "source": "Fullscreen",
+    "translation": "",
+    "category": "settings",
+    "context": "y.scale-container > y > y > label",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.borderless_window",
+    "source": "Borderless Window",
+    "translation": "",
+    "category": "settings",
+    "context": "y.scale-container > y > y > label",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.warning_if_you_have_already_started_the",
+    "source": "Warning! If you have already started the simulation on a bigger screen, you might loose some particles when moving to a smaller screen.",
+    "translation": "",
+    "category": "particle",
+    "context": "y > y > y.scale-container > y",
+    "complexity": "medium",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "menu.are_you_sure_you_want_to_start_a_new_gam",
+    "source": "Are you sure you want to start a new game?",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "menu.yes",
+    "source": "Yes",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "menu.no",
+    "source": "No",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "menu.continue",
+    "source": "Continue",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "menu.save_game",
+    "source": "Save Game",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y.scale-container > button - one branch of a conditional; alternatives: ['Saving...', 'Saved!']",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "ui.saved",
+    "source": "Saved!",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > button - one branch of a conditional; alternatives: ['Saving...', 'Save Game']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.saving",
+    "source": "Saving...",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > button - one branch of a conditional; alternatives: ['Saved!', 'Save Game']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "menu.new_game",
+    "source": "New Game",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "stats.stats_2",
+    "source": "Stats",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "stats.run_history_2",
+    "source": "Run History",
+    "translation": "",
+    "category": "stats",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "settings.graphics",
+    "source": "Graphics",
+    "translation": "",
+    "category": "settings",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "menu.exit",
+    "source": "Exit",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y.scale-container > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.negotiatiating_prices",
+    "source": "Negotiatiating prices...",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.negotiation_price",
+    "source": "negotiation price",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.scale-container > y > y - one branch of a conditional; alternatives: ['rates']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.rates",
+    "source": "rates",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.scale-container > y > y - one branch of a conditional; alternatives: ['negotiation price']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.unchanged",
+    "source": "unchanged",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > y - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.marketplace",
+    "source": "Marketplace",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.scale-container > y > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.negotiate_0_prices1234",
+    "source": "Negotiate {0} prices{1}({2}){3}{4}",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.scale-container > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Negotiate "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "null===(n=u.types.find(function(e){return e.id===E}))||void 0===n?void 0:n.name"
+      },
+      {
+        "type": "text",
+        "value": " prices"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": "("
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "o[E]-(l[E]?l[E]*o[E]:0)"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      },
+      {
+        "type": "expression",
+        "index": 3,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "expression",
+        "index": 4,
+        "source": "c[E]&&c[E]>=.5?\"\".concat((50*(1-c[E])).toFixed(2),\"% effectiveness\"):\"\""
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "null===(n=u.types.find(function(e){return e.id===E}))||void 0===n?void 0:n.name"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 2,
+        "source": "o[E]-(l[E]?l[E]*o[E]:0)"
+      },
+      {
+        "index": 3,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 4,
+        "source": "c[E]&&c[E]>=.5?\"\".concat((50*(1-c[E])).toFixed(2),\"% effectiveness\"):\"\""
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}",
+      "{3}",
+      "{4}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.effectiveness",
+    "source": "% effectiveness",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > y > button - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.select_resource_to_negotiate_prices",
+    "source": "Select resource to negotiate prices",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.scale-container > y > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.max_4",
+    "source": " (MAX)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > y - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.all",
+    "source": "ALL",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.trade",
+    "source": "TRADE",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.zero_t_t_2",
+    "source": "zero T_T",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y.scale-container > span - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.01_base_price_2",
+    "source": "{0}+{1}% base price",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > span > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[d.id-1],style:{height:48,width:48,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "type": "text",
+        "value": "+"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "100*d.roll"
+      },
+      {
+        "type": "text",
+        "value": "% base price"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[d.id-1],style:{height:48,width:48,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "index": 1,
+        "source": "100*d.roll"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "menu.close_5",
+    "source": "Close",
+    "translation": "",
+    "category": "menu",
+    "context": "y.scale-container > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "gambling.re_spin_0_2",
+    "source": "Re-spin! ({0})",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.scale-container > y > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Re-spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "oo(r)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "oo(r)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.free_4",
+    "source": "Free",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y > button - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.research.research.name",
+    "source": "Research",
+    "translation": "",
+    "category": "research",
+    "context": "data-table field 'name' of 'research'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.extractor.extractors.name",
+    "source": "Extractors",
+    "translation": "",
+    "category": "extractor",
+    "context": "data-table field 'name' of 'extractors'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.marketplace.traders.name",
+    "source": "Traders",
+    "translation": "",
+    "category": "marketplace",
+    "context": "data-table field 'name' of 'traders'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "research.boost",
+    "source": "Boost",
+    "translation": "",
+    "category": "research",
+    "context": "y > y > y.scale-container > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "research.no_research_in_progress",
+    "source": "No research in progress",
+    "translation": "",
+    "category": "research",
+    "context": "y > y > y.scale-container - one branch of a conditional",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "research.0_1_available_2",
+    "source": "{0} {1} available",
+    "translation": "",
+    "category": "research",
+    "context": "y > y.scale-container > <Component> > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": " available"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "research.select_what_to_boost",
+    "source": "Select what to boost",
+    "translation": "",
+    "category": "research",
+    "context": "y > y > y.scale-container > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.use_0_12",
+    "source": "Use {0} {1}{2}",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > <Component> > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Use "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "\"research\"===s?\"to boost \".concat((null==o?void 0:o.name)||\"\").concat(a?\"\".concat(o?\" and \":\"\").concat(null==a?void 0:a...."
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      },
+      {
+        "index": 2,
+        "source": "\"research\"===s?\"to boost \".concat((null==o?void 0:o.name)||\"\").concat(a?\"\".concat(o?\" and \":\"\").concat(null==a?void 0:a...."
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "research.research_by",
+    "source": " research by ",
+    "translation": "",
+    "category": "research",
+    "context": "y > y.scale-container > <Component> > y - one branch of a conditional; alternatives: ['to boost ', ' and ', 'to boost ', ' by 100%\\n for ', ' months']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "research.to_boost",
+    "source": "to boost ",
+    "translation": "",
+    "category": "research",
+    "context": "y > y.scale-container > <Component> > y - one branch of a conditional; alternatives: [' and ', ' research by ', ' by 100%\\n for ', ' months']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=no, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.and",
+    "source": " and ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > <Component> > y - one branch of a conditional; alternatives: ['to boost ', ' research by ', 'to boost ', ' by 100%\\n for ', ' months']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.by_100_for",
+    "source": " by 100%\n for ",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > <Component> > y - one branch of a conditional; alternatives: ['to boost ', ' and ', ' research by ', 'to boost ', ' months']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=yes - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.months_7",
+    "source": " months",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.scale-container > <Component> > y - one branch of a conditional; alternatives: ['to boost ', ' and ', ' research by ', 'to boost ', ' by 100%\\n for ']; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "research.boost_2",
+    "source": "BOOST",
+    "translation": "",
+    "category": "research",
+    "context": "y > y.scale-container > <Component> > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.click_to_start_research",
+    "source": "click to start research",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.click_to_enqueue_research",
+    "source": "click to enqueue research",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.not_enough_resources",
+    "source": "not enough resources",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.researching",
+    "source": "researching...",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.click_to_queue_research",
+    "source": "click to queue research",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "canvas.research_status.another_research_in_progress",
+    "source": "another research in progress",
+    "translation": "",
+    "category": "canvas",
+    "context": "research card status line, drawn right-aligned via fillText",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "menu.close_6",
+    "source": "Close",
+    "translation": "",
+    "category": "menu",
+    "context": "y > y > y > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "research.queue",
+    "source": "queue",
+    "translation": "",
+    "category": "research",
+    "context": "y > y > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.01",
+    "source": "Jan",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.02",
+    "source": "Feb",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.03",
+    "source": "Mar",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.04",
+    "source": "Apr",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.05",
+    "source": "May",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.06",
+    "source": "Jun",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.07",
+    "source": "Jul",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.08",
+    "source": "Aug",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.09",
+    "source": "Sep",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.10",
+    "source": "Oct",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.11",
+    "source": "Nov",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "date.month.12",
+    "source": "Dec",
+    "translation": "",
+    "category": "hud",
+    "context": "month abbreviation in the always-visible in-game date",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.price_upgrade_roll.title",
+    "source": "Price upgrade roll",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'title'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.particle.chance_upgrade_roll.title",
+    "source": "Chance upgrade roll",
+    "translation": "",
+    "category": "particle",
+    "context": "data-table field 'title'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "data.ui.money.title",
+    "source": "money",
+    "translation": "",
+    "category": "ui",
+    "context": "data-table field 'title'",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "trader.sell_cap_0",
+    "source": "sell cap: {0}",
+    "translation": "",
+    "category": "trader",
+    "context": "y.card > y > y > span",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "sell cap: "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "p"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "p"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "research.boost_3",
+    "source": "boost",
+    "translation": "",
+    "category": "research",
+    "context": "y.scale-container > y.card > y > button#sell-button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "particle.chance_2",
+    "source": "chance+",
+    "translation": "",
+    "category": "particle",
+    "context": "y.scale-container > y.card > y > button#sell-button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.sell",
+    "source": "sell",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y.card > y > button#sell-button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "extractor.extractor",
+    "source": "Extractor",
+    "translation": "",
+    "category": "extractor",
+    "context": "y > y > <Component> > y.card",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "extractor.jammed",
+    "source": "Jammed!",
+    "translation": "",
+    "category": "extractor",
+    "context": "<Component> > y.card > y > span#clicksPerSecond - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.s",
+    "source": "/s",
+    "translation": "",
+    "category": "ui",
+    "context": "y.card > y > span#clicksPerSecond > w",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.s_2",
+    "source": "/s",
+    "translation": "",
+    "category": "ui",
+    "context": "span#clicksPerSecond > w > <Component> > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.x_2",
+    "source": " x 2",
+    "translation": "",
+    "category": "ui",
+    "context": "w > <Component> > span > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "extractor.upgrade_speed",
+    "source": "upgrade speed",
+    "translation": "",
+    "category": "extractor",
+    "context": "y > <Component> > y.card > button#buy-ac-button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.max_5",
+    "source": " (MAX)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > <Component> > y.card > button#buy-ac-button - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "extractor.buy_extractor_01_2",
+    "source": "buy extractor #{0}{1} ({2})",
+    "translation": "",
+    "category": "extractor",
+    "context": "y > <Component> > y > button#buy-ac-button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "buy extractor #"
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "S+1"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": " ("
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "zo(S)*((null===(i=We.current)||void 0===i?void 0:i.extractorCostModifier)||1)"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "S+1"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 2,
+        "source": "zo(S)*((null===(i=We.current)||void 0===i?void 0:i.extractorCostModifier)||1)"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "extractor.buy_extractor0_1",
+    "source": "buy extractor{0} ({1})",
+    "translation": "",
+    "category": "extractor",
+    "context": "y > y > y > button#buy-ac-button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "buy extractor"
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": " ("
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "zo(0)*((null===(l=We.current)||void 0===l?void 0:l.extractorCostModifier)||1)"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 1,
+        "source": "zo(0)*((null===(l=We.current)||void 0===l?void 0:l.extractorCostModifier)||1)"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.turn_0",
+    "source": "Turn {0}",
+    "translation": "",
+    "category": "ui",
+    "context": "<Component> > y.card > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Turn "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "g[x].enabled?\"off\":\"on\""
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "g[x].enabled?\"off\":\"on\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.off",
+    "source": "off",
+    "translation": "",
+    "category": "ui",
+    "context": "<Component> > y.card > y > button - one branch of a conditional; alternatives: ['on']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.on",
+    "source": "on",
+    "translation": "",
+    "category": "ui",
+    "context": "<Component> > y.card > y > button - one branch of a conditional; alternatives: ['off']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.trader",
+    "source": "Trader",
+    "translation": "",
+    "category": "marketplace",
+    "context": "<Component> > y.card > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "trader.sells_15_0_every_1_s",
+    "source": "sells 15 {0} every {1}  s",
+    "translation": "",
+    "category": "trader",
+    "context": "<Component> > y.card > y > span#clicksPerSecond",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "sells 15 "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "null===(c=f.types.find(function(e){return e.id===g[x].type}))||void 0===c?void 0:c.name"
+      },
+      {
+        "type": "text",
+        "value": " every "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"span\",{className:g[x].boostedUntil?\"boosted\":\"\"},+(1/(g[x].salesPerSecond*(g[x].boostedUntil?2:1))).toF..."
+      },
+      {
+        "type": "text",
+        "value": "  s"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "null===(c=f.types.find(function(e){return e.id===g[x].type}))||void 0===c?void 0:c.name"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"span\",{className:g[x].boostedUntil?\"boosted\":\"\"},+(1/(g[x].salesPerSecond*(g[x].boostedUntil?2:1))).toF..."
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "trader.select_item",
+    "source": "select item",
+    "translation": "",
+    "category": "trader",
+    "context": "<Component> > y.card > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "extractor.upgrade_speed_2",
+    "source": "upgrade speed",
+    "translation": "",
+    "category": "extractor",
+    "context": "<Component> > y.card > y > button#buy-ac-button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.max_6",
+    "source": " (MAX)",
+    "translation": "",
+    "category": "ui",
+    "context": "<Component> > y.card > y > button#buy-ac-button - one branch of a conditional; BUILT WITH .concat() - reaches the DOM glued to neighbouring text, so it must be replaced as a substring, not as a whole node",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "marketplace.hire_trader_0",
+    "source": "hire trader ({0})",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > <Component> > y > button#buy-as-button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "hire trader ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "No"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "No"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "marketplace.hire_trader_0_1",
+    "source": "hire trader {0} ({1})",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y > y > button#buy-as-button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "hire trader "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": " ("
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "No"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 1,
+        "source": "No"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "gambling.gambler",
+    "source": "Gambler",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.scale-container > y > y.card > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.set_limit",
+    "source": "set limit",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y.card > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.spins_0",
+    "source": "Spins {0}",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.scale-container > y > y.card > y",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "Spins "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "K.includes(\"professional-gambler-3\")?\"when possible\":K.includes(\"professional-gambler-2\")?\"twice a year\":\"once a year\""
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "K.includes(\"professional-gambler-3\")?\"when possible\":K.includes(\"professional-gambler-2\")?\"twice a year\":\"once a year\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.once_a_year",
+    "source": "once a year",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y.card > y - one branch of a conditional; alternatives: ['when possible', 'twice a year']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.twice_a_year",
+    "source": "twice a year",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y.card > y - one branch of a conditional; alternatives: ['when possible', 'once a year']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.when_possible",
+    "source": "when possible",
+    "translation": "",
+    "category": "ui",
+    "context": "y.scale-container > y > y.card > y - one branch of a conditional; alternatives: ['twice a year', 'once a year']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.slot",
+    "source": "Slot",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.card > y > button > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.off_2",
+    "source": "OFF",
+    "translation": "",
+    "category": "ui",
+    "context": "y.card > y > button > y - one branch of a conditional; alternatives: ['ON']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.on_2",
+    "source": "ON",
+    "translation": "",
+    "category": "ui",
+    "context": "y.card > y > button > y - one branch of a conditional; alternatives: ['OFF']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.wheel",
+    "source": "Wheel",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.card > y > button > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.off_3",
+    "source": "OFF",
+    "translation": "",
+    "category": "ui",
+    "context": "y.card > y > button > y - one branch of a conditional; alternatives: ['ON']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.on_3",
+    "source": "ON",
+    "translation": "",
+    "category": "ui",
+    "context": "y.card > y > button > y - one branch of a conditional; alternatives: ['OFF']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "marketplace.marketplace_2",
+    "source": "Marketplace",
+    "translation": "",
+    "category": "marketplace",
+    "context": "y > y.card > y > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "gambling.slot_machine",
+    "source": "Slot Machine",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.scale-container > y.card > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ascension.merchant",
+    "source": "Merchant",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > w > span",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ascension.scientist",
+    "source": "Scientist",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > w > span",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ascension.iron_man",
+    "source": "Iron Man",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > w > span",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "ascension.industry_specialist",
+    "source": "Industry Specialist",
+    "translation": "",
+    "category": "ascension",
+    "context": "y > y > w > span",
+    "complexity": "low",
+    "priority": "P2",
+    "fragment": false
+  },
+  {
+    "id": "gambling.gambler_2",
+    "source": "Gambler",
+    "translation": "",
+    "category": "gambling",
+    "context": "y > y > w > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.options",
+    "source": "options",
+    "translation": "",
+    "category": "settings",
+    "context": "y.card > y > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.hide_ui",
+    "source": "Hide UI",
+    "translation": "",
+    "category": "settings",
+    "context": "y.card > y > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.music_vol",
+    "source": "music vol",
+    "translation": "",
+    "category": "settings",
+    "context": "y > y.right-side > y.card > y",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.0_text",
+    "source": "{0} Text",
+    "translation": "",
+    "category": "settings",
+    "context": "y.right-side > y.card > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      },
+      {
+        "type": "text",
+        "value": " Text"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "settings.hide",
+    "source": "Hide",
+    "translation": "",
+    "category": "settings",
+    "context": "y.right-side > y.card > y > button - one branch of a conditional; alternatives: ['Show']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.show",
+    "source": "Show",
+    "translation": "",
+    "category": "ui",
+    "context": "y.right-side > y.card > y > button - one branch of a conditional; alternatives: ['Hide']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "research.research_lab",
+    "source": "Research Lab",
+    "translation": "",
+    "category": "research",
+    "context": "y.card > y > y > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.particul",
+    "source": "Particul",
+    "translation": "",
+    "category": "ui",
+    "context": "y.card > y > y > h1",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.1_in_0",
+    "source": "1 in {0}",
+    "translation": "",
+    "category": "ui",
+    "context": "y > y > y > w",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "text",
+        "value": "1 in "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.thresholdBonus||t.mastery?\"\".concat(Math.max(t.threshold-t.threshold*(t.mastery?[.15,.25,.5][t.mastery-1]:0)-t.thresho..."
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.thresholdBonus||t.mastery?\"\".concat(Math.max(t.threshold-t.threshold*(t.mastery?[.15,.25,.5][t.mastery-1]:0)-t.thresho..."
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.0_base",
+    "source": "{0} base",
+    "translation": "",
+    "category": "ui",
+    "context": "y > w > <Component> > span",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.threshold"
+      },
+      {
+        "type": "text",
+        "value": " base"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.threshold"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.0_bonus",
+    "source": " - {0} bonus",
+    "translation": "",
+    "category": "ui",
+    "context": "y > w > <Component> > span",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing",
+    "parts": [
+      {
+        "type": "text",
+        "value": " - "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.thresholdBonus+(t.maxed&&U.includes(\"iron-man\")?1:0)"
+      },
+      {
+        "type": "text",
+        "value": " bonus"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.thresholdBonus+(t.maxed&&U.includes(\"iron-man\")?1:0)"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "ui.max",
+    "source": " (MAX)",
+    "translation": "",
+    "category": "ui",
+    "context": "y > w > <Component> > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false,
+    "preserveEdgeWhitespace": true,
+    "edgeNote": "leading=yes, trailing=no - this text is concatenated with a value; keep the edge spacing"
+  },
+  {
+    "id": "ui.0_base_2",
+    "source": "{0} base",
+    "translation": "",
+    "category": "ui",
+    "context": "y > w > <Component> > span",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.cost"
+      },
+      {
+        "type": "text",
+        "value": " base"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.cost"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "gambling.price_wheel",
+    "source": "Price Wheel",
+    "translation": "",
+    "category": "gambling",
+    "context": "y.right-side > y.card > y > span",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.show_ui",
+    "source": "Show UI",
+    "translation": "",
+    "category": "settings",
+    "context": "<Component> > y > y > button",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "settings.0_text_2",
+    "source": "{0} Text",
+    "translation": "",
+    "category": "settings",
+    "context": "<Component> > y > y > button",
+    "complexity": "high",
+    "priority": "P1",
+    "fragment": true,
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      },
+      {
+        "type": "text",
+        "value": " Text"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "rule": "reuse every placeholder exactly once; order may change"
+  },
+  {
+    "id": "settings.hide_2",
+    "source": "Hide",
+    "translation": "",
+    "category": "settings",
+    "context": "<Component> > y > y > button - one branch of a conditional; alternatives: ['Show']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "ui.show_2",
+    "source": "Show",
+    "translation": "",
+    "category": "ui",
+    "context": "<Component> > y > y > button - one branch of a conditional; alternatives: ['Hide']",
+    "complexity": "low",
+    "priority": "P1",
+    "fragment": false
+  },
+  {
+    "id": "error.uh_oh_particul_encountered_a_critical_er",
+    "source": "Uh-oh, Particul encountered a critical error!",
+    "translation": "",
+    "category": "error",
+    "context": "va > div > span",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "error.error_code",
+    "source": "Error code:",
+    "translation": "",
+    "category": "error",
+    "context": "va > div > abbr",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "error.copy_error_code",
+    "source": "Copy Error Code",
+    "translation": "",
+    "category": "error",
+    "context": "va > div > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  },
+  {
+    "id": "error.reload",
+    "source": "Reload",
+    "translation": "",
+    "category": "error",
+    "context": "va > div > button",
+    "complexity": "low",
+    "priority": "P0",
+    "fragment": false
+  }
+]

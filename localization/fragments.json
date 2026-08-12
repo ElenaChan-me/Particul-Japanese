@@ -1,0 +1,1558 @@
+[
+  {
+    "id": "gambling.re_spin_0",
+    "source": "Re-spin! ({0})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "gambling",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@266774",
+    "offset": 266774,
+    "element": "button",
+    "context": "y.scale-container > y > y > button",
+    "nearby": [
+      "span",
+      "spin-result",
+      "flex-end",
+      "center",
+      "none"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Re-spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "a?\"MAX\":Ke(i)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "a?\"MAX\":Ke(i)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "gambling.spin_0",
+    "source": "Spin! ({0})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "gambling",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@817437",
+    "offset": 817437,
+    "element": "button",
+    "context": "y > y > y > button",
+    "nearby": [
+      "img",
+      "pixelated",
+      "span",
+      "hidden",
+      "normal"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "U?\"MAX\":Xn(u)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "U?\"MAX\":Xn(u)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "ui.01_base_price",
+    "source": "{0}+{1}% base price",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@824687",
+    "offset": 824687,
+    "element": "y",
+    "context": "y > span > y",
+    "nearby": [
+      "img",
+      "pixelated",
+      "drop-shadow(0px 0px 2px rgba(0, 0, 0, .5))",
+      ",100*B[n].roll,",
+      "):e.createElement("
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[x.id-1],style:{height:24,width:24,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "type": "text",
+        "value": "+"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "100*x.roll"
+      },
+      {
+        "type": "text",
+        "value": "% base price"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[x.id-1],style:{height:24,width:24,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "index": 1,
+        "source": "100*x.roll"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "gambling.spin_0_2",
+    "source": "Spin! ({0})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "gambling",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@825054",
+    "offset": 825054,
+    "element": "button",
+    "context": "y > y > y > button",
+    "nearby": [
+      "zero T_T",
+      "img",
+      "pixelated",
+      ",100*x.roll,",
+      "flex-end"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "nr(c)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "nr(c)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "stats.score_x_0",
+    "source": "score x {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "stats",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@837975",
+    "offset": 837975,
+    "element": "span",
+    "context": "y.scale-container > y > y#stat-playtime > span",
+    "nearby": [
+      ",null,",
+      "),e.createElement(",
+      ",null,function(e){if(e<12)return",
+      ".concat(e,",
+      ").concat(5*e,"
+    ],
+    "complexity": "high",
+    "priority": "P2",
+    "parts": [
+      {
+        "type": "text",
+        "value": "score x "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "gr(parseInt((o.playtime/12).toFixed()))"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "gr(parseInt((o.playtime/12).toFixed()))"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "gambling.0_spins_per_year",
+    "source": "{0} spins per year",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "gambling",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@840413",
+    "offset": 840413,
+    "element": "span",
+    "context": "y > y.scale-container > y > span",
+    "nearby": [
+      "center",
+      "0px 0px 27px rgba(0, 0, 0, 0.5)",
+      ",null,",
+      "input",
+      "slider"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "0==c?\"unlimited\":c"
+      },
+      {
+        "type": "text",
+        "value": " spins per year"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "0==c?\"unlimited\":c"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "research.0_1_available",
+    "source": "{0} {1} available",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "research",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@852103",
+    "offset": 852103,
+    "element": "y",
+    "context": "y > y > y.scale-container > y",
+    "nearby": [
+      "2px solid magenta",
+      "2px solid black",
+      "img",
+      "flex-end",
+      ",e.createElement("
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": " available"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "particle.use_0_1to_increase_2_chance_by_3",
+    "source": "Use {0} {1}To increase {2} chance by {3}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "particle",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@852547",
+    "offset": 852547,
+    "element": "y",
+    "context": "y.scale-container > <Component> > <Component> > y",
+    "nearby": [
+      ",e.createElement(",
+      ",{src:Le[10],style:{height:32,width:32}}),",
+      "input",
+      "slider",
+      "range"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Use "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": "To increase "
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "e.createElement(\"img\",{src:Le[c-1],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": " chance by "
+      },
+      {
+        "type": "expression",
+        "index": 3,
+        "source": "100*h"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[10],style:{height:32,width:32}})"
+      },
+      {
+        "index": 2,
+        "source": "e.createElement(\"img\",{src:Le[c-1],style:{height:32,width:32}})"
+      },
+      {
+        "index": 3,
+        "source": "100*h"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}",
+      "{3}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "stats.playtime_0",
+    "source": "Playtime: {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "stats",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@857945",
+    "offset": 857945,
+    "element": "span",
+    "context": "y > y.scale-container > y.card > span",
+    "nearby": [
+      "button",
+      "close",
+      "span",
+      "No runs recorded yet",
+      "card"
+    ],
+    "complexity": "high",
+    "priority": "P2",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Playtime: "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "function(e){if(e<12)return\"\".concat(e,\" months (\").concat(5*e,\" seconds)\");var t=(e/12).toFixed();if(t<60)return\"\".conca..."
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "function(e){if(e<12)return\"\".concat(e,\" months (\").concat(5*e,\" seconds)\");var t=(e/12).toFixed();if(t<60)return\"\".conca..."
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "stats.total_score_0",
+    "source": "Total Score: {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "stats",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@858333",
+    "offset": 858333,
+    "element": "span",
+    "context": "y > y.scale-container > y.card > span",
+    "nearby": [
+      "span",
+      "Playtime: ",
+      ".concat(e,",
+      ").concat(5*e,",
+      ");var t=(e/12).toFixed();if(t<60)return"
+    ],
+    "complexity": "high",
+    "priority": "P2",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Total Score: "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.totalScore"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.totalScore"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "marketplace.negotiate_0_prices1234",
+    "source": "Negotiate {0} prices{1}({2}){3}{4}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "marketplace",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@888287",
+    "offset": 888287,
+    "element": "button",
+    "context": "y > y.scale-container > y > button",
+    "nearby": [
+      "center",
+      "0px 0px 27px rgba(0, 0, 0, 0.5)",
+      "space-between",
+      ",{style:{background:",
+      "),E&&E>a.current.rarity.types[0].id&&i.includes("
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Negotiate "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "null===(n=u.types.find(function(e){return e.id===E}))||void 0===n?void 0:n.name"
+      },
+      {
+        "type": "text",
+        "value": " prices"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": "("
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "o[E]-(l[E]?l[E]*o[E]:0)"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      },
+      {
+        "type": "expression",
+        "index": 3,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "expression",
+        "index": 4,
+        "source": "c[E]&&c[E]>=.5?\"\".concat((50*(1-c[E])).toFixed(2),\"% effectiveness\"):\"\""
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "null===(n=u.types.find(function(e){return e.id===E}))||void 0===n?void 0:n.name"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 2,
+        "source": "o[E]-(l[E]?l[E]*o[E]:0)"
+      },
+      {
+        "index": 3,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 4,
+        "source": "c[E]&&c[E]>=.5?\"\".concat((50*(1-c[E])).toFixed(2),\"% effectiveness\"):\"\""
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}",
+      "{3}",
+      "{4}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "ui.01_base_price_2",
+    "source": "{0}+{1}% base price",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@909682",
+    "offset": 909682,
+    "element": "y",
+    "context": "y > y.scale-container > span > y",
+    "nearby": [
+      "img",
+      "pixelated",
+      "drop-shadow(0px 0px 2px rgba(0, 0, 0, .5))",
+      ",100*u[n].roll,",
+      "):e.createElement("
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[d.id-1],style:{height:48,width:48,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "type": "text",
+        "value": "+"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "100*d.roll"
+      },
+      {
+        "type": "text",
+        "value": "% base price"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"img\",{src:Le[d.id-1],style:{height:48,width:48,imageRendering:\"pixelated\"}})"
+      },
+      {
+        "index": 1,
+        "source": "100*d.roll"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "gambling.re_spin_0_2",
+    "source": "Re-spin! ({0})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "gambling",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@910184",
+    "offset": 910184,
+    "element": "button",
+    "context": "y.scale-container > y > y > button",
+    "nearby": [
+      "pixelated",
+      ",100*d.roll,",
+      "flex-end",
+      "center",
+      "none"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Re-spin! ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "oo(r)||\"Free\""
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "oo(r)||\"Free\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "research.0_1_available_2",
+    "source": "{0} {1} available",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "research",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@914054",
+    "offset": 914054,
+    "element": "y",
+    "context": "y > y.scale-container > <Component> > y",
+    "nearby": [
+      "center",
+      ",null,",
+      "7px 13px",
+      "pointer",
+      "4px solid cyan"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      },
+      {
+        "type": "text",
+        "value": " available"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "f"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "ui.use_0_12",
+    "source": "Use {0} {1}{2}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@914583",
+    "offset": 914583,
+    "element": "y",
+    "context": "y > y.scale-container > <Component> > y",
+    "nearby": [
+      "input",
+      "research",
+      "slider",
+      "range",
+      "span"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Use "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "\"research\"===s?\"to boost \".concat((null==o?void 0:o.name)||\"\").concat(a?\"\".concat(o?\" and \":\"\").concat(null==a?void 0:a...."
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "h"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"img\",{src:Le[9],style:{height:32,width:32}})"
+      },
+      {
+        "index": 2,
+        "source": "\"research\"===s?\"to boost \".concat((null==o?void 0:o.name)||\"\").concat(a?\"\".concat(o?\" and \":\"\").concat(null==a?void 0:a...."
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "trader.sell_cap_0",
+    "source": "sell cap: {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "trader",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@951283",
+    "offset": 951283,
+    "element": "span",
+    "context": "y.card > y > y > span",
+    "nearby": [
+      "number",
+      "center",
+      "flex-end",
+      "span",
+      "sell cap: "
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "sell cap: "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "p"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "p"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "extractor.buy_extractor_01_2",
+    "source": "buy extractor #{0}{1} ({2})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "extractor",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@953921",
+    "offset": 953921,
+    "element": "button",
+    "context": "y > <Component> > y > button#buy-ac-button",
+    "nearby": [
+      "upgrade speed",
+      " (MAX)",
+      "4px dashed rgba(255, 255, 255, 0.5)",
+      "border-box",
+      "button"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "buy extractor #"
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "S+1"
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": " ("
+      },
+      {
+        "type": "expression",
+        "index": 2,
+        "source": "zo(S)*((null===(i=We.current)||void 0===i?void 0:i.extractorCostModifier)||1)"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "S+1"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 2,
+        "source": "zo(S)*((null===(i=We.current)||void 0===i?void 0:i.extractorCostModifier)||1)"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}",
+      "{2}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "extractor.buy_extractor0_1",
+    "source": "buy extractor{0} ({1})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "extractor",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@954823",
+    "offset": 954823,
+    "element": "button",
+    "context": "y > y > y > button#buy-ac-button",
+    "nearby": [
+      ",fontSize:10},S===n?{color:",
+      ",border:",
+      ",background:",
+      "}:{color:",
+      "}),{},{height:16,width:16,letterSpacing:"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "buy extractor"
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": " ("
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "zo(0)*((null===(l=We.current)||void 0===l?void 0:l.extractorCostModifier)||1)"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 1,
+        "source": "zo(0)*((null===(l=We.current)||void 0===l?void 0:l.extractorCostModifier)||1)"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "ui.turn_0",
+    "source": "Turn {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@955364",
+    "offset": 955364,
+    "element": "button",
+    "context": "<Component> > y.card > y > button",
+    "nearby": [
+      "buy extractor",
+      ",null),",
+      "card",
+      "border-box",
+      "button"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Turn "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "g[x].enabled?\"off\":\"on\""
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "g[x].enabled?\"off\":\"on\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "trader.sells_15_0_every_1_s",
+    "source": "sells 15 {0} every {1}  s",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "trader",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@955754",
+    "offset": 955754,
+    "element": "span",
+    "context": "<Component> > y.card > y > span#clicksPerSecond",
+    "nearby": [
+      "button",
+      "pointer",
+      "rgba(0, 0, 0, .2)",
+      "underline dotted",
+      "Turn "
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "sells 15 "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "null===(c=f.types.find(function(e){return e.id===g[x].type}))||void 0===c?void 0:c.name"
+      },
+      {
+        "type": "text",
+        "value": " every "
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "e.createElement(\"span\",{className:g[x].boostedUntil?\"boosted\":\"\"},+(1/(g[x].salesPerSecond*(g[x].boostedUntil?2:1))).toF..."
+      },
+      {
+        "type": "text",
+        "value": "  s"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "null===(c=f.types.find(function(e){return e.id===g[x].type}))||void 0===c?void 0:c.name"
+      },
+      {
+        "index": 1,
+        "source": "e.createElement(\"span\",{className:g[x].boostedUntil?\"boosted\":\"\"},+(1/(g[x].salesPerSecond*(g[x].boostedUntil?2:1))).toF..."
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "marketplace.hire_trader_0",
+    "source": "hire trader ({0})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "marketplace",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@956561",
+    "offset": 956561,
+    "element": "button",
+    "context": "y > <Component> > y > button#buy-as-button",
+    "nearby": [
+      "),e.createElement(",
+      ",{id:",
+      "upgrade speed",
+      " (MAX)",
+      "4px dashed rgba(255, 255, 255, 0.5)"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "hire trader ("
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "No"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "No"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "marketplace.hire_trader_0_1",
+    "source": "hire trader {0} ({1})",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "marketplace",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@957230",
+    "offset": 957230,
+    "element": "button",
+    "context": "y > y > y > button#buy-as-button",
+    "nearby": [
+      "white",
+      "2px inset white",
+      "2px inset black",
+      "black",
+      "4px dashed rgba(255, 255, 255, 0.5)"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "hire trader "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "type": "text",
+        "value": " ("
+      },
+      {
+        "type": "expression",
+        "index": 1,
+        "source": "No"
+      },
+      {
+        "type": "text",
+        "value": ")"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "e.createElement(\"br\",null)"
+      },
+      {
+        "index": 1,
+        "source": "No"
+      }
+    ],
+    "placeholders": [
+      "{0}",
+      "{1}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "gambling.spins_0",
+    "source": "Spins {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "gambling",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@957745",
+    "offset": 957745,
+    "element": "y",
+    "context": "y.scale-container > y > y.card > y",
+    "nearby": [
+      "professional-gambler-1",
+      "card",
+      "Gambler",
+      "professional-gambler-3",
+      "button"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "Spins "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "K.includes(\"professional-gambler-3\")?\"when possible\":K.includes(\"professional-gambler-2\")?\"twice a year\":\"once a year\""
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "K.includes(\"professional-gambler-3\")?\"when possible\":K.includes(\"professional-gambler-2\")?\"twice a year\":\"once a year\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "settings.0_text",
+    "source": "{0} Text",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "settings",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@965925",
+    "offset": 965925,
+    "element": "button",
+    "context": "y.right-side > y.card > y > button",
+    "nearby": [
+      "button",
+      "nowrap",
+      "Hide UI",
+      "music vol",
+      "input"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      },
+      {
+        "type": "text",
+        "value": " Text"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "ui.1_in_0",
+    "source": "1 in {0}",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@970818",
+    "offset": 970818,
+    "element": "w",
+    "context": "y > y > y > w",
+    "nearby": [
+      "0 0 30px",
+      "img",
+      "relative",
+      "0 0 125px",
+      "span"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": "1 in "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.thresholdBonus||t.mastery?\"\".concat(Math.max(t.threshold-t.threshold*(t.mastery?[.15,.25,.5][t.mastery-1]:0)-t.thresho..."
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.thresholdBonus||t.mastery?\"\".concat(Math.max(t.threshold-t.threshold*(t.mastery?[.15,.25,.5][t.mastery-1]:0)-t.thresho..."
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "ui.0_base",
+    "source": "{0} base",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@970878",
+    "offset": 970878,
+    "element": "span",
+    "context": "y > w > <Component> > span",
+    "nearby": [
+      "0 0 30px",
+      "img",
+      "relative",
+      "0 0 125px",
+      "span"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.threshold"
+      },
+      {
+        "type": "text",
+        "value": " base"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.threshold"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "ui.0_bonus",
+    "source": " - {0} bonus",
+    "leadingSpace": true,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@971052",
+    "offset": 971052,
+    "element": "span",
+    "context": "y > w > <Component> > span",
+    "nearby": [
+      "relative",
+      "0 0 125px",
+      "span",
+      " base",
+      "):null,t.thresholdBonus>0&&e.createElement("
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "text",
+        "value": " - "
+      },
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.thresholdBonus+(t.maxed&&U.includes(\"iron-man\")?1:0)"
+      },
+      {
+        "type": "text",
+        "value": " bonus"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.thresholdBonus+(t.maxed&&U.includes(\"iron-man\")?1:0)"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": false
+  },
+  {
+    "id": "ui.0_base_2",
+    "source": "{0} base",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "ui",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@971806",
+    "offset": 971806,
+    "element": "span",
+    "context": "y > w > <Component> > span",
+    "nearby": [
+      " (MAX)",
+      "1 in ",
+      "iron-man",
+      "relative",
+      "0 0 100px"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "t.cost"
+      },
+      {
+        "type": "text",
+        "value": " base"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "t.cost"
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  },
+  {
+    "id": "settings.0_text_2",
+    "source": "{0} Text",
+    "leadingSpace": false,
+    "trailingSpace": false,
+    "category": "settings",
+    "type": "jsx_fragment_group",
+    "fragment": true,
+    "render": "dom",
+    "location": "renderer/main_window/index.js@972781",
+    "offset": 972781,
+    "element": "button",
+    "context": "<Component> > y > y > button",
+    "nearby": [
+      "span",
+      "pointer",
+      "Price Wheel",
+      "flex-end",
+      "button"
+    ],
+    "complexity": "high",
+    "priority": "P1",
+    "parts": [
+      {
+        "type": "expression",
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      },
+      {
+        "type": "text",
+        "value": " Text"
+      }
+    ],
+    "expressions": [
+      {
+        "index": 0,
+        "source": "_?\"Show\":\"Hide\""
+      }
+    ],
+    "placeholders": [
+      "{0}"
+    ],
+    "sameSource": true
+  }
+]

@@ -1,0 +1,1258 @@
+[
+  {
+    "researchId": "particul",
+    "name": "Particul",
+    "description": "Shows all particles, their drop chances, and their prices",
+    "requirements": [],
+    "price": {
+      "1": 100
+    },
+    "duration": 4,
+    "x": 0,
+    "y": 0,
+    "offset": 784309
+  },
+  {
+    "researchId": "marketplace",
+    "name": "The Marketplace",
+    "description": "Unlocks exchanging common resources for rarer ones. Fair rates!",
+    "requirements": [
+      "particul"
+    ],
+    "price": {
+      "1": 200,
+      "2": 10
+    },
+    "duration": 4,
+    "x": 0,
+    "y": -128,
+    "offset": 784482
+  },
+  {
+    "researchId": "interest-1",
+    "name": "Term Deposit",
+    "description": "Earn 1% interest on your balance at the end of each year",
+    "requirements": [
+      "marketplace"
+    ],
+    "price": {
+      "5": 50
+    },
+    "duration": 8,
+    "x": null,
+    "y": -128,
+    "offset": 784690
+  },
+  {
+    "researchId": "interest-2",
+    "name": "Investment Strategy",
+    "description": "Earn 3% interest on your balance at the end of each year",
+    "requirements": [
+      "interest-1"
+    ],
+    "price": {
+      "5": 200,
+      "9": 1
+    },
+    "duration": 16,
+    "x": null,
+    "y": -256,
+    "offset": 784885
+  },
+  {
+    "researchId": "interest-3",
+    "name": "Hedge Fund",
+    "description": "Earn 5% interest on your balance at the end of each year",
+    "requirements": [
+      "interest-2"
+    ],
+    "price": {
+      "5": 1,
+      "9": 10
+    },
+    "duration": 48,
+    "x": 256,
+    "y": -256,
+    "offset": 785092
+  },
+  {
+    "researchId": "slot-machine",
+    "name": "Slot Machine",
+    "description": "Allows you to spin the machine for increasing resource drop chances",
+    "requirements": [
+      "particul"
+    ],
+    "price": {
+      "2": 10,
+      "3": 10,
+      "4": 10,
+      "5": 10
+    },
+    "duration": 12,
+    "x": -128,
+    "y": 0,
+    "offset": 785294
+  },
+  {
+    "researchId": "loyalty-program",
+    "name": "Loyalty Program",
+    "description": "Reduces the cost of the Slot Machine spin and Price Wheel roll one step back each year",
+    "requirements": [
+      "slot-machine"
+    ],
+    "price": {
+      "2": 50,
+      "3": 20,
+      "4": 10
+    },
+    "duration": 16,
+    "x": -256,
+    "y": 0,
+    "offset": 785519
+  },
+  {
+    "researchId": "loyalty-program-2",
+    "name": "Loyalty Program II",
+    "description": "Reduces the cost of the Slot Machine spin and Price Wheel roll two steps back each year",
+    "requirements": [
+      "loyalty-program"
+    ],
+    "price": {
+      "3": 1,
+      "4": 300,
+      "5": 200
+    },
+    "duration": 32,
+    "x": -384,
+    "y": 0,
+    "offset": 785770
+  },
+  {
+    "researchId": "loyalty-program-3",
+    "name": "Loyalty Program III",
+    "description": "Reduces the cost of the Slot Machine spin and Price Wheel to base price each year",
+    "requirements": [
+      "loyalty-program-2",
+      "extractor-overdrive-2"
+    ],
+    "price": {
+      "5": 999,
+      "6": 99,
+      "9": 9
+    },
+    "duration": 56,
+    "x": -384,
+    "y": null,
+    "offset": 786033
+  },
+  {
+    "researchId": "professional-gambler-1",
+    "name": "Professional Gambler",
+    "description": "Automatically spins the Slot Machine and Price Wheel once per year",
+    "requirements": [
+      "loyalty-program-3"
+    ],
+    "price": {
+      "2": 2,
+      "6": 200,
+      "9": 20
+    },
+    "duration": 48,
+    "x": -512,
+    "y": null,
+    "offset": 786320
+  },
+  {
+    "researchId": "professional-gambler-2",
+    "name": "Professional Gambler II",
+    "description": "Automatically spins the Slot Machine and Price Wheel twice per year",
+    "requirements": [
+      "professional-gambler-1"
+    ],
+    "price": {
+      "6": 1,
+      "7": 1
+    },
+    "duration": 64,
+    "x": -640,
+    "y": null,
+    "offset": 786576
+  },
+  {
+    "researchId": "professional-gambler-3",
+    "name": "Professional Gambler III",
+    "description": "Automatically spins the Slot Machine and Price Wheel when you have enough money",
+    "requirements": [
+      "professional-gambler-2"
+    ],
+    "price": {
+      "5": 1,
+      "8": 1,
+      "9": 500
+    },
+    "duration": 96,
+    "x": -768,
+    "y": null,
+    "offset": 786836
+  },
+  {
+    "researchId": "market-negotiation",
+    "name": "Market Negotiation",
+    "description": "Adds the ability to negotiate marketplace rates",
+    "requirements": [
+      "marketplace"
+    ],
+    "price": {
+      "1": 500,
+      "2": 10,
+      "3": 5
+    },
+    "duration": 12,
+    "x": 0,
+    "y": -256,
+    "offset": 787111
+  },
+  {
+    "researchId": "negotiation-mastery-1",
+    "name": "Negotiation Mastery",
+    "description": "Improves your negotiation skills a bit",
+    "requirements": [
+      "market-negotiation"
+    ],
+    "price": {
+      "2": 100,
+      "3": 50
+    },
+    "duration": 12,
+    "x": -128,
+    "y": -256,
+    "offset": 787332
+  },
+  {
+    "researchId": "negotiation-mastery-2",
+    "name": "Negotiation Mastery II",
+    "description": "Improves your negotiation skills considerably",
+    "requirements": [
+      "negotiation-mastery-1"
+    ],
+    "price": {
+      "3": 200,
+      "4": 100,
+      "5": 50
+    },
+    "duration": 12,
+    "x": -256,
+    "y": -256,
+    "offset": 787554
+  },
+  {
+    "researchId": "negotiation-mastery-3",
+    "name": "Negotiation Mastery III",
+    "description": "Improves your negotiation skills greatly",
+    "requirements": [
+      "negotiation-mastery-2"
+    ],
+    "price": {
+      "5": 500,
+      "6": 200,
+      "7": 100,
+      "9": 1
+    },
+    "duration": 12,
+    "x": -384,
+    "y": -256,
+    "offset": 787795
+  },
+  {
+    "researchId": "negotiation-mastery-4",
+    "name": "Negotiation Mastery IV",
+    "description": "Improves your negotiation skills tremendously",
+    "requirements": [
+      "negotiation-mastery-3"
+    ],
+    "price": {
+      "6": 1,
+      "7": 500,
+      "8": 200,
+      "9": 50
+    },
+    "duration": 16,
+    "x": -512,
+    "y": -256,
+    "offset": 788037
+  },
+  {
+    "researchId": "negotiation-mastery-5",
+    "name": "Negotiation Mastery V",
+    "description": "Makes you a master negotiator",
+    "requirements": [
+      "negotiation-mastery-5"
+    ],
+    "price": {
+      "6": 777,
+      "7": 777,
+      "8": 777,
+      "9": 777
+    },
+    "duration": 32,
+    "x": -640,
+    "y": -256,
+    "offset": 788284
+  },
+  {
+    "researchId": "price-wheel",
+    "name": "Price Wheel",
+    "description": "Enables spinning the price wheel to raise prices for resources",
+    "requirements": [
+      "marketplace",
+      "slot-machine"
+    ],
+    "price": {
+      "2": 15,
+      "3": 5,
+      "4": 15,
+      "5": 5
+    },
+    "duration": 12,
+    "x": -128,
+    "y": -128,
+    "offset": 788505
+  },
+  {
+    "researchId": "better-rolls-1",
+    "name": "Better Rolls",
+    "description": "Improves the Slot Machine spins and Price Wheel rolls slightly",
+    "requirements": [
+      "price-wheel",
+      "loyalty-program"
+    ],
+    "price": {
+      "2": 100,
+      "3": 50,
+      "4": 20
+    },
+    "duration": 16,
+    "x": -256,
+    "y": -128,
+    "offset": 788741
+  },
+  {
+    "researchId": "better-rolls-2",
+    "name": "Better Rolls II",
+    "description": "Improves the Slot Machine spins and Price Wheel rolls significantly",
+    "requirements": [
+      "better-rolls-1"
+    ],
+    "price": {
+      "3": 150,
+      "4": 100,
+      "5": 50
+    },
+    "duration": 20,
+    "x": -384,
+    "y": -128,
+    "offset": 788982
+  },
+  {
+    "researchId": "better-rolls-3",
+    "name": "Better Rolls III",
+    "description": "Improves the Slot Machine spins and Price Wheel rolls substantially",
+    "requirements": [
+      "better-rolls-2"
+    ],
+    "price": {
+      "2": 2,
+      "3": 1,
+      "4": 200,
+      "5": 100,
+      "6": 50
+    },
+    "duration": 24,
+    "x": -512,
+    "y": -128,
+    "offset": 789217
+  },
+  {
+    "researchId": "better-rolls-4",
+    "name": "Better Rolls IV",
+    "description": "Greatly improves the Slot Machine spins and Price Wheel rolls",
+    "requirements": [
+      "better-rolls-3"
+    ],
+    "price": {
+      "2": 5,
+      "3": 2500,
+      "4": 1,
+      "5": 500,
+      "6": 200,
+      "7": 100
+    },
+    "duration": 32,
+    "x": -640,
+    "y": -128,
+    "offset": 789465
+  },
+  {
+    "researchId": "better-rolls-5",
+    "name": "Better Rolls V",
+    "description": "Dramatically improves the Slot Machine spins and Price Wheel rolls",
+    "requirements": [
+      "better-rolls-4"
+    ],
+    "price": {
+      "2": 3,
+      "3": 2,
+      "9": 10
+    },
+    "duration": 48,
+    "x": -768,
+    "y": -128,
+    "offset": 789714
+  },
+  {
+    "researchId": "extra-slots-1",
+    "name": "Extra Slot Column",
+    "description": "Adds another column to the Slot Machine",
+    "requirements": [
+      "loyalty-program"
+    ],
+    "price": {
+      "3": 5,
+      "4": 1,
+      "5": 1
+    },
+    "duration": 24,
+    "x": -512,
+    "y": 0,
+    "offset": 789946
+  },
+  {
+    "researchId": "extra-slots-2",
+    "name": "Extra Slot Column II",
+    "description": "Adds one more column to the Slot Machine",
+    "requirements": [
+      "extra-slots-1"
+    ],
+    "price": {
+      "4": 3,
+      "5": 2,
+      "6": 1
+    },
+    "duration": 32,
+    "x": -640,
+    "y": 0,
+    "offset": 790152
+  },
+  {
+    "researchId": "extra-slots-3",
+    "name": "Extra Slot Column III",
+    "description": "Adds yet another column to the Slot Machine",
+    "requirements": [
+      "extra-slots-2"
+    ],
+    "price": {
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 5,
+      "9": 50
+    },
+    "duration": 48,
+    "x": -768,
+    "y": 0,
+    "offset": 790360
+  },
+  {
+    "researchId": "sell-capacity-1",
+    "name": "Sell Capacity",
+    "description": "Increases the number of particles that can be manually sold at once to 50",
+    "requirements": [
+      "trader-overdrive-1"
+    ],
+    "price": {
+      "4": 200,
+      "5": 100
+    },
+    "duration": 16,
+    "x": null,
+    "y": -384,
+    "offset": 790585
+  },
+  {
+    "researchId": "sell-capacity-2",
+    "name": "Sell Capacity II",
+    "description": "Increases the number of particles that can be manually sold at once to 100",
+    "requirements": [
+      "sell-capacity-1"
+    ],
+    "price": {
+      "4": 500,
+      "2": 200,
+      "3": 100
+    },
+    "duration": 24,
+    "x": null,
+    "y": -512,
+    "offset": 790823
+  },
+  {
+    "researchId": "sell-capacity-3",
+    "name": "Sell Capacity III",
+    "description": "Increases the number of particles that can be manually sold at once to 200",
+    "requirements": [
+      "sell-capacity-2"
+    ],
+    "price": {
+      "5": 2,
+      "6": 1
+    },
+    "duration": 32,
+    "x": null,
+    "y": -640,
+    "offset": 791068
+  },
+  {
+    "researchId": "sell-capacity-4",
+    "name": "Sell Capacity IV",
+    "description": "Increases the number of particles that can be manually sold at once to 500",
+    "requirements": [
+      "sell-capacity-3"
+    ],
+    "price": {
+      "5": 5,
+      "6": 3,
+      "7": 2,
+      "8": 1
+    },
+    "duration": 48,
+    "x": null,
+    "y": -768,
+    "offset": 791308
+  },
+  {
+    "researchId": "sell-capacity-5",
+    "name": "Sell Capacity V",
+    "description": "Increases the number of particles that can be manually sold at once to 1000",
+    "requirements": [
+      "sell-capacity-4"
+    ],
+    "price": {
+      "7": 1,
+      "8": 5,
+      "9": 1
+    },
+    "duration": 56,
+    "x": null,
+    "y": -896,
+    "offset": 791559
+  },
+  {
+    "researchId": "trader-overdrive-1",
+    "name": "Trader Overdrive",
+    "description": "Gives the trader a small chance to make a critical trade. Also gives a smaller chance  to critically fail the trade",
+    "requirements": [
+      "market-negotiation"
+    ],
+    "price": {
+      "2": 200,
+      "3": 20
+    },
+    "duration": 32,
+    "x": 0,
+    "y": -384,
+    "offset": 791807
+  },
+  {
+    "researchId": "trader-overdrive-2",
+    "name": "Trader Overdrive II",
+    "description": "Improves Trader Overdive critical chance slightly",
+    "requirements": [
+      "trader-overdrive-1"
+    ],
+    "price": {
+      "2": 3,
+      "3": 1,
+      "4": 500
+    },
+    "duration": 56,
+    "x": -128,
+    "y": -384,
+    "offset": 792094
+  },
+  {
+    "researchId": "trader-overdrive-3",
+    "name": "Trader Overdrive III",
+    "description": "Improves Trader Overdive critical chance further",
+    "requirements": [
+      "trader-overdrive-2"
+    ],
+    "price": {
+      "3": 5,
+      "4": 2500,
+      "5": 1,
+      "6": 300
+    },
+    "duration": 72,
+    "x": -128,
+    "y": -512,
+    "offset": 792328
+  },
+  {
+    "researchId": "extra-seller-slot-1",
+    "name": "Extra Trader Spot",
+    "description": "Allows hiring a second trader!",
+    "requirements": [
+      "trader-overdrive-1"
+    ],
+    "price": {
+      "2": 200,
+      "3": 100,
+      "4": 50
+    },
+    "duration": 16,
+    "x": 0,
+    "y": -512,
+    "offset": 792570
+  },
+  {
+    "researchId": "extra-seller-slot-2",
+    "name": "Extra Trader Spot II",
+    "description": "Allows hiring a third trader!",
+    "requirements": [
+      "extra-seller-slot-1"
+    ],
+    "price": {
+      "2": 500,
+      "3": 200,
+      "4": 100
+    },
+    "duration": 16,
+    "x": 0,
+    "y": -640,
+    "offset": 792781
+  },
+  {
+    "researchId": "extra-seller-slot-3",
+    "name": "Extra Trader Spots III",
+    "description": "Allows hiring a fourth and fifth trader!",
+    "requirements": [
+      "extra-seller-slot-2"
+    ],
+    "price": {
+      "2": 2,
+      "3": 1,
+      "4": 500,
+      "6": 50
+    },
+    "duration": 16,
+    "x": 0,
+    "y": -768,
+    "offset": 792996
+  },
+  {
+    "researchId": "extra-seller-slot-4",
+    "name": "Extra Trader Spots IV",
+    "description": "Allows hiring a sixth and seventh trader!",
+    "requirements": [
+      "extra-seller-slot-3"
+    ],
+    "price": {
+      "2": 5,
+      "3": 4,
+      "4": 2,
+      "7": 80
+    },
+    "duration": 16,
+    "x": 0,
+    "y": -896,
+    "offset": 793229
+  },
+  {
+    "researchId": "extra-seller-slot-5",
+    "name": "Extra Trader Spots V",
+    "description": "Unlocks three extra trader slots, up to 10!",
+    "requirements": [
+      "extra-seller-slot-4"
+    ],
+    "price": {
+      "2": 15,
+      "3": 1,
+      "4": 3,
+      "9": 50
+    },
+    "duration": 16,
+    "x": 0,
+    "y": -1024,
+    "offset": 793462
+  },
+  {
+    "researchId": "research-speed-1",
+    "name": "Lab Equipment",
+    "description": "Speeds up research time by 25%",
+    "requirements": [
+      "particul"
+    ],
+    "price": {
+      "1": 500,
+      "2": 100
+    },
+    "duration": 16,
+    "x": null,
+    "y": 0,
+    "offset": 793695
+  },
+  {
+    "researchId": "research-speed-2",
+    "name": "Lab Equipment II",
+    "description": "Speeds up research time by 50%",
+    "requirements": [
+      "research-speed-1"
+    ],
+    "price": {
+      "2": 200,
+      "3": 100,
+      "4": 10
+    },
+    "duration": 16,
+    "x": 256,
+    "y": 0,
+    "offset": 793879
+  },
+  {
+    "researchId": "research-speed-3",
+    "name": "Lab Equipment III",
+    "description": "Research  twice as fast",
+    "requirements": [
+      "research-speed-2"
+    ],
+    "price": {
+      "2": 2,
+      "3": 1,
+      "4": 500
+    },
+    "duration": 16,
+    "x": 384,
+    "y": 0,
+    "offset": 794080
+  },
+  {
+    "researchId": "research-speed-4",
+    "name": "Lab Equipment IV",
+    "description": "Speeds up research time by 150%",
+    "requirements": [
+      "research-speed-3"
+    ],
+    "price": {
+      "2": 3,
+      "3": 2,
+      "4": 500
+    },
+    "duration": 16,
+    "x": 512,
+    "y": 0,
+    "offset": 794276
+  },
+  {
+    "researchId": "research-speed-5",
+    "name": "Lab Equipment V",
+    "description": "Speeds up research time by 200%",
+    "requirements": [
+      "research-speed-4"
+    ],
+    "price": {
+      "2": 4,
+      "3": 3,
+      "4": 2,
+      "5": 1
+    },
+    "duration": 16,
+    "x": 640,
+    "y": 0,
+    "offset": 794479
+  },
+  {
+    "researchId": "research-queue",
+    "name": "Research Queue",
+    "description": "Allows you to queue research",
+    "requirements": [
+      "research-speed-2"
+    ],
+    "price": {
+      "2": 5,
+      "3": 1,
+      "5": 10
+    },
+    "duration": 16,
+    "x": 256,
+    "y": -128,
+    "offset": 794685
+  },
+  {
+    "researchId": "parallel-research",
+    "name": "Parallel Research",
+    "description": "Allows running 2 researches in parallel at 75% speed",
+    "requirements": [
+      "research-queue",
+      "research-speed-3"
+    ],
+    "price": {
+      "2": 1,
+      "3": 5,
+      "5": 1,
+      "6": 500
+    },
+    "duration": 16,
+    "x": 384,
+    "y": -128,
+    "offset": 794884
+  },
+  {
+    "researchId": "extractor-efficiency-1",
+    "name": "Extractor Efficiency",
+    "description": "Increases Extractor speed",
+    "requirements": [
+      "particul"
+    ],
+    "price": {
+      "1": 1,
+      "2": 100,
+      "3": 20
+    },
+    "duration": 16,
+    "x": 0,
+    "y": null,
+    "offset": 795142
+  },
+  {
+    "researchId": "extractor-efficiency-2",
+    "name": "Extractor Efficiency II",
+    "description": "Increases Extractor speed",
+    "requirements": [
+      "extractor-efficiency-1"
+    ],
+    "price": {
+      "2": 1,
+      "3": 500,
+      "4": 200
+    },
+    "duration": 24,
+    "x": 0,
+    "y": 256,
+    "offset": 795345
+  },
+  {
+    "researchId": "extractor-efficiency-3",
+    "name": "Extractor Efficiency III",
+    "description": "Increases Extractor speed",
+    "requirements": [
+      "extractor-efficiency-2"
+    ],
+    "price": {
+      "2": 3,
+      "3": 2,
+      "4": 1,
+      "5": 500
+    },
+    "duration": 32,
+    "x": 0,
+    "y": 384,
+    "offset": 795567
+  },
+  {
+    "researchId": "extractor-efficiency-4",
+    "name": "Extractor Efficiency IV",
+    "description": "Increases Extractor speed",
+    "requirements": [
+      "extractor-efficiency-3"
+    ],
+    "price": {
+      "3": 1,
+      "4": 5,
+      "5": 1
+    },
+    "duration": 56,
+    "x": 0,
+    "y": 512,
+    "offset": 795796
+  },
+  {
+    "researchId": "extractor-efficiency-5",
+    "name": "Extractor Efficiency V",
+    "description": "Increases Extractor speed",
+    "requirements": [
+      "extractor-efficiency-4"
+    ],
+    "price": {
+      "3": 3,
+      "4": 15,
+      "5": 5,
+      "6": 1
+    },
+    "duration": 64,
+    "x": 0,
+    "y": 640,
+    "offset": 796018
+  },
+  {
+    "researchId": "extractor-overdrive-1",
+    "name": "Extractor Overdrive",
+    "description": "Gives the extractor a small chance to mine two particles at once. Also gives a smaller chance to jam for 0.5s",
+    "requirements": [
+      "extractor-efficiency-1"
+    ],
+    "price": {
+      "2": 500,
+      "3": 100
+    },
+    "duration": 24,
+    "x": -128,
+    "y": null,
+    "offset": 796245
+  },
+  {
+    "researchId": "extractor-overdrive-2",
+    "name": "Extractor Overdrive II",
+    "description": "Gives extractor a small chance to mine two particles at the same time. Also gives a smaller chance for extractor to jam for 0.5s",
+    "requirements": [
+      "extractor-overdrive-1"
+    ],
+    "price": {
+      "3": 1,
+      "4": 500
+    },
+    "duration": 48,
+    "x": -256,
+    "y": null,
+    "offset": 796541
+  },
+  {
+    "researchId": "extractor-overdrive-3",
+    "name": "Extractor Overdrive III",
+    "description": "Gives extractor a small chance to mine two particles at the same time. Also gives a smaller chance for extractor to jam for 0.5s",
+    "requirements": [
+      "extractor-overdrive-2"
+    ],
+    "price": {
+      "3": 1,
+      "4": 5,
+      "5": 1500,
+      "6": 500
+    },
+    "duration": 96,
+    "x": -256,
+    "y": 256,
+    "offset": 796858
+  },
+  {
+    "researchId": "lubricant-1",
+    "name": "Lubricants",
+    "description": "Reduces the jam chance by a third",
+    "requirements": [
+      "extractor-overdrive-3",
+      "extra-clicker-slot-2"
+    ],
+    "price": {
+      "6": 1
+    },
+    "duration": 64,
+    "x": -256,
+    "y": 384,
+    "offset": 797180
+  },
+  {
+    "researchId": "lubricant-2",
+    "name": "Lubricants II",
+    "description": "Reduces the jam chance by two thirds",
+    "requirements": [
+      "lubricant-1"
+    ],
+    "price": {
+      "6": 5
+    },
+    "duration": 72,
+    "x": -256,
+    "y": 512,
+    "offset": 797388
+  },
+  {
+    "researchId": "lubricant-3",
+    "name": "Lubricants III",
+    "description": "Eliminates Extractor jamming problems!",
+    "requirements": [
+      "lubricant-2"
+    ],
+    "price": {
+      "6": 1,
+      "7": 5
+    },
+    "duration": 80,
+    "x": -256,
+    "y": 640,
+    "offset": 797569
+  },
+  {
+    "researchId": "extra-clicker-slot-1",
+    "name": "Extra Extractor Slot",
+    "description": "Allows buying a second extractor!",
+    "requirements": [
+      "extractor-overdrive-1"
+    ],
+    "price": {
+      "2": 300,
+      "3": 200,
+      "4": 100
+    },
+    "duration": 16,
+    "x": -128,
+    "y": 256,
+    "offset": 797768
+  },
+  {
+    "researchId": "extra-clicker-slot-2",
+    "name": "Extra Extractor Slot II",
+    "description": "Allows buying a third extractor!",
+    "requirements": [
+      "extra-clicker-slot-1"
+    ],
+    "price": {
+      "2": 1,
+      "3": 500,
+      "4": 250,
+      "5": 100
+    },
+    "duration": 32,
+    "x": -128,
+    "y": 384,
+    "offset": 797993
+  },
+  {
+    "researchId": "extra-clicker-slot-3",
+    "name": "Extra Extractor Slots III",
+    "description": "Allows buying a fourth and fifth extractor!",
+    "requirements": [
+      "extra-clicker-slot-2"
+    ],
+    "price": {
+      "2": 3,
+      "3": 2,
+      "4": 500,
+      "5": 200
+    },
+    "duration": 56,
+    "x": -128,
+    "y": 512,
+    "offset": 798225
+  },
+  {
+    "researchId": "extra-clicker-slot-4",
+    "name": "Extra Extractor Slots IV",
+    "description": "Allows buying a sixth and seventh extractor!",
+    "requirements": [
+      "extra-clicker-slot-3"
+    ],
+    "price": {
+      "2": 5,
+      "3": 5,
+      "4": 1,
+      "5": 500
+    },
+    "duration": 64,
+    "x": -128,
+    "y": 640,
+    "offset": 798470
+  },
+  {
+    "researchId": "extra-clicker-slot-5",
+    "name": "Extra Extractor Slots V",
+    "description": "Unlocks three extra extractor slots, up to 10!",
+    "requirements": [
+      "extra-clicker-slot-4"
+    ],
+    "price": {
+      "2": 1,
+      "3": 1,
+      "4": 5,
+      "5": 1,
+      "9": 50
+    },
+    "duration": 80,
+    "x": -128,
+    "y": 768,
+    "offset": 798715
+  },
+  {
+    "researchId": "mouse-drill",
+    "name": "Mouse Drill",
+    "description": "Lets you hold the mouse button to spawn new particles",
+    "requirements": [
+      "extractor-efficiency-1"
+    ],
+    "price": {
+      "2": 10,
+      "3": 5
+    },
+    "duration": 6,
+    "x": null,
+    "y": null,
+    "offset": 798957
+  },
+  {
+    "researchId": "mouse-drill-speed-1",
+    "name": "Mouse Drill Speed I",
+    "description": "Increases Mouse Drill speed",
+    "requirements": [
+      "mouse-drill",
+      "research-speed-2"
+    ],
+    "price": {
+      "2": 20,
+      "3": 10
+    },
+    "duration": 8,
+    "x": 256,
+    "y": null,
+    "offset": 799171
+  },
+  {
+    "researchId": "mouse-drill-speed-2",
+    "name": "Mouse Drill Speed II",
+    "description": "Increases Mouse Drill speed",
+    "requirements": [
+      "mouse-drill-speed-1"
+    ],
+    "price": {
+      "2": 50,
+      "3": 25,
+      "4": 5
+    },
+    "duration": 12,
+    "x": 256,
+    "y": 256,
+    "offset": 799385
+  },
+  {
+    "researchId": "mouse-drill-speed-3",
+    "name": "Mouse Drill Speed III",
+    "description": "Increases Mouse Drill speed",
+    "requirements": [
+      "mouse-drill-speed-2"
+    ],
+    "price": {
+      "2": 100,
+      "3": 50,
+      "4": 25
+    },
+    "duration": 16,
+    "x": 256,
+    "y": 512,
+    "offset": 799595
+  },
+  {
+    "researchId": "mouse-drill-speed-4",
+    "name": "Mouse Drill Speed IV",
+    "description": "Increases Mouse Drill speed",
+    "requirements": [
+      "mouse-drill-speed-3"
+    ],
+    "price": {
+      "3": 100,
+      "4": 50,
+      "5": 25
+    },
+    "duration": 20,
+    "x": 256,
+    "y": 640,
+    "offset": 799808
+  },
+  {
+    "researchId": "gemstone-mastery-1",
+    "name": "Gemstone Mastery",
+    "description": "Improves the base drop chance of all gemstones by 15%",
+    "requirements": [
+      "extractor-efficiency-3",
+      "research-speed-3"
+    ],
+    "price": {
+      "6": 30,
+      "7": 20,
+      "8": 10,
+      "9": 10
+    },
+    "duration": 24,
+    "x": 384,
+    "y": 384,
+    "offset": 800019
+  },
+  {
+    "researchId": "gemstone-mastery-2",
+    "name": "Gemstone Mastery II",
+    "description": "Improves the base drop chance of all gemstones by 25%",
+    "requirements": [
+      "gemstone-mastery-1"
+    ],
+    "price": {
+      "6": 300,
+      "7": 200,
+      "8": 100,
+      "9": 50
+    },
+    "duration": 32,
+    "x": 384,
+    "y": 512,
+    "offset": 800277
+  },
+  {
+    "researchId": "gemstone-mastery-3",
+    "name": "Gemstone Mastery III",
+    "description": "Improves the base drop chance of all gemstones by 50%",
+    "requirements": [
+      "gemstone-mastery-2"
+    ],
+    "price": {
+      "6": 500,
+      "7": 300,
+      "8": 200,
+      "9": 100
+    },
+    "duration": 48,
+    "x": 384,
+    "y": 640,
+    "offset": 800518
+  },
+  {
+    "researchId": "hope-cope-technology",
+    "name": "Hope/Cope Technology",
+    "description": "Unlocks two special particles: hopium and copium",
+    "requirements": [
+      "gemstone-mastery-1"
+    ],
+    "price": {
+      "6": 1,
+      "7": 1,
+      "8": 500,
+      "9": 200
+    },
+    "duration": 24,
+    "x": 640,
+    "y": 384,
+    "offset": 800763
+  },
+  {
+    "researchId": "gamewinnium",
+    "name": "The Gamewinnium",
+    "description": "Unlocks the Gamewinnium, the final particle which wins the game when dropped. Copium can speed up this research, and Hopium can increase the chances of this particle to drop",
+    "requirements": [
+      "hope-cope-technology"
+    ],
+    "price": {
+      "6": 99999,
+      "7": 99999,
+      "8": 99999,
+      "9": 9999
+    },
+    "duration": 9999,
+    "x": 640,
+    "y": 512,
+    "offset": 800994
+  }
+]
